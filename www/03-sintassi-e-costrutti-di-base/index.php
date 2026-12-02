@@ -44,6 +44,7 @@ $escape = static fn (string $testo): string => htmlspecialchars($testo, ENT_QUOT
     <h1>Sintassi e costrutti di base</h1>
     <p>Scegli un esempio per confrontare il codice PHP con il suo risultato.</p>
     <p><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/README.md">Guide ed esercizi del capitolo</a></p>
+    <p><a href="esempi/01_Variabili_TipiDati/06_Superglobali.php">Laboratorio sulle superglobali</a>: prova GET, POST, cookie e caricamento di un file.</p>
 
     <?php if ($errore): ?>
         <p role="alert">Esempio non trovato. Scegli uno dei collegamenti del catalogo.</p>

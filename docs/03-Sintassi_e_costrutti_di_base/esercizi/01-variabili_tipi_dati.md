@@ -13,6 +13,9 @@ per verificare le ipotesi.
 | 5 | Copia un array e modifica la copia; ripeti con un oggetto. | L'array originale resta invariato; l'oggetto assegnato è condiviso |
 | 6 | Scrivi una funzione che riceva il nome e restituisca un saluto. | Il nome deve arrivare come parametro |
 | 7 | Crea una closure con `use` e modifica dopo la variabile esterna. | La cattura per valore conserva il valore acquisito |
+| 8 | Leggi `nome` da `$_GET` e mostra un saluto con output HTML codificato. | Parametro assente, `nome=Ada`, `nome=0` e `nome[]=Ada` senza errori di tipo |
+| 9 | Invia un nome tramite POST e mostra anche il metodo con `$_SERVER`. | Prima apertura con GET; invio con POST; campo vuoto e campo mancante |
+| 10 | Prova il laboratorio delle superglobali e documenta le fonti dei dati. | GET e POST con nomi diversi; cookie alla richiesta successiva; file con nome e dimensione; `APP_ENV` configurato oppure assente |
 
 ## Domande di controllo
 
@@ -20,10 +23,12 @@ per verificare le ipotesi.
 - Perché `null` non equivale a una variabile mai inizializzata?
 - Un blocco `if` crea lo scope di blocco di JavaScript?
 - `declare(strict_types=1)` rende immutabile il tipo di ogni variabile?
+- Perché `$_REQUEST` può dare risultati diversi se cambia `request_order`?
+- `setcookie()` modifica subito `$_COOKIE` nella stessa richiesta?
+- Perché `$_ENV` può essere vuoto e perché non conviene mostrarlo interamente?
 
 Consegna i file e una breve spiegazione dei risultati di almeno tre casi.
 
-
 ---
 
-[Indice della sezione](../README.md) · [Indice del capitolo](../../README.md)
+[Guida: Variabili e tipi di dati](../01-variabili_tipi_dati.md) · [Indice degli esercizi](README.md) · [Indice del capitolo](../README.md)

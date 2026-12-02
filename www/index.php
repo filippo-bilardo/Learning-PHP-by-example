@@ -50,17 +50,25 @@
     <h3>03 — Sintassi e costrutti di base</h3>
     <ul>
         <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/README.md">Presentazione e indice del capitolo</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/01_Variabili_TipiDati/README.md">Variabili e tipi di dati</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/02_Operatori/README.md">Operatori</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/03_Strutture_Condizionali/README.md">Strutture condizionali</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/04_Cicli_Iterazioni/README.md">Cicli e iterazioni</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/01-variabili_tipi_dati.md">Variabili e tipi di dati</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/02-operatori.md">Operatori</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/03-strutture_condizionali.md">Strutture condizionali</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/04-cicli_iterazioni.md">Cicli e iterazioni</a></li>
+    </ul>
+
+    <h3>Indici dei prossimi capitoli</h3>
+    <ul>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/04-Accesso_a_pagina_riservata.md">04 — Accesso a pagina riservata (indice)</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Form_validation.md">05 — Form validation (indice)</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/06-Gestione_delle_sessioni_nelle_applicazioni_web.md">06 — Gestione delle sessioni nelle applicazioni web (indice)</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/07-Login_con_PHP_e_MySQL.md">07 — Login con PHP e MySQL (indice)</a></li>
     </ul>
 
     <h2>Esempi da eseguire</h2>
     <ol>
         <li><a href="01-hello-php/">Hello PHP</a>: un saluto generato con <code>echo</code> e le informazioni di <code>phpinfo()</code>.</li>
         <li><a href="02-pagina-riservata/">Pagina riservata</a>: un form di login e una sessione PHP.</li>
-        <li><a href="03-sintassi-e-costrutti-di-base/">Sintassi e costrutti di base</a>: 21 esempi PHP con codice e risultato.</li>
+        <li><a href="03-sintassi-e-costrutti-di-base/">Sintassi e costrutti di base</a>: 22 esempi PHP con codice e risultato e un laboratorio sulle superglobali.</li>
     </ol>
 </body>
 </html>

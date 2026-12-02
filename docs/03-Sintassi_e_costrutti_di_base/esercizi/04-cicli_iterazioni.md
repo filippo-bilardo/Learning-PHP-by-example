@@ -31,7 +31,6 @@ $studenti = [
 4. Aggiungi uno studente senza voti e mostrane la media come non disponibile.
 5. Ripeti il calcolo dopo aver modificato un voto e verifica il cambiamento.
 
-
 ---
 
-[Indice della sezione](../README.md) · [Indice del capitolo](../../README.md)
+[Guida: Cicli e iterazioni](../04-cicli_iterazioni.md) · [Indice degli esercizi](README.md) · [Indice del capitolo](../README.md)
