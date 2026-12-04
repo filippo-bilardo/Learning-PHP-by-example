@@ -60,7 +60,7 @@ impedire lo svolgimento degli esercizi di base.
 
 | Componente | Riferimento del corso |
 |---|---|
-| PHP | PHP 8.3, coerente con l'ambiente attuale del repository. Dichiarare la versione minima di ogni funzionalità introdotta. |
+| PHP | PHP 8.x, coerente con l'ambiente attuale del repository. Dichiarare la versione minima di ogni funzionalità introdotta. |
 | Dipendenze | Composer 2 e autoloading; introdurli nel capitolo dedicato. |
 | Database | MySQL 8.4 nell'ambiente Compose attuale; MariaDB come alternativa, con differenze dichiarate quando rilevanti. |
 | Accesso ai dati | PDO e driver `pdo_mysql`; presentare `mysqli` come confronto, evitando di alternare le due API nello stesso percorso. |
@@ -197,12 +197,10 @@ per la struttura del corso.
 
 ## Indice proposto
 
-I primi tre capitoli corrispondono ai materiali presenti; il loro completamento
-rispetto a queste specifiche è un'attività distinta dalla creazione delle guide
-successive. Per i capitoli dal 04 al 07 sono disponibili gli indici in
-`docs/04-Accesso_a_pagina_riservata.md`, `docs/05-Form_validation.md`,
+I primi cinque capitoli hanno materiali disponibili. Per i capitoli 06 e 07
+sono disponibili gli indici in
 `docs/06-Gestione_delle_sessioni_nelle_applicazioni_web.md` e
-`docs/07-Login_con_PHP_e_MySQL.md`: le guide sono da sviluppare.
+`docs/07-Login_con_PHP_e_MySQL.md`.
 I capitoli dal 08 in poi costituiscono il programma futuro.
 
 | N. | Capitolo | Contenuti e risultato atteso |
@@ -210,8 +208,8 @@ I capitoli dal 08 in poi costituiscono il programma futuro.
 | 01 | Introduzione | Ruolo di PHP, modello client-server, HTTP, pagine statiche e dinamiche, sviluppo server-side, CGI, FastCGI, PHP-FPM e confronto fra i principali linguaggi server-side. Eseguire saluto, `phpinfo()` e login dimostrativo. |
 | 02 | Ambiente di sviluppo | Web4Student, `php.ini`, Apache, Nginx, XAMPP, Git e GitHub, Codespaces e altre soluzioni online. Pubblicare Hello World e sincronizzare le copie di lavoro. |
 | 03 | Sintassi e costrutti di base | Sintassi, variabili, costanti, tipi, conversioni, superglobali, operatori, coalescenza nulla, ternario, isset, condizioni e cicli. Quattro guide unificate e attività raccolte nella cartella `esercizi`. |
-| 04 | Accesso a pagina riservata | Indice disponibile. Form di login, lettura dei dati POST, controllo delle credenziali dimostrative e generazione del contenuto nella richiesta corrente. |
-| 05 | Form validation | Indice disponibile. Validazione lato server, campi obbligatori, tipi, formati, intervalli, errori per campo e ripresentazione del form. |
+| 04 | Accesso a pagina riservata | Form di login, lettura dei dati POST, controllo delle credenziali dimostrative e generazione del contenuto nella richiesta corrente. Guide, esempi, esercizi e quiz disponibili. |
+| 05 | Form validation | Validazione lato server, tipi, formati, intervalli ed errori per campo. Guide, esempi, esercizi e quiz disponibili. |
 | 06 | Gestione delle sessioni nelle applicazioni web | Indice disponibile. Persistenza fra richieste, cookie identificativo, $_SESSION, accesso a più pagine riservate, logout, scadenza e sicurezza essenziale. |
 | 07 | Login con PHP e MySQL | Indice disponibile. Tabella utenti, collegamento PDO, query parametrizzate, hash delle password, verifica delle credenziali e integrazione con le sessioni. |
 | 08 | Funzioni e organizzazione del codice | Parametri, valori restituiti, tipi, scope, riferimenti, argomenti variadici, closure, arrow function e inclusione dei file. Scomporre un problema in funzioni verificabili. |
