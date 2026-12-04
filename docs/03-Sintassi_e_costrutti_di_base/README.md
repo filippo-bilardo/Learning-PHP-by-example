@@ -5,7 +5,7 @@ sintassi, variabili, tipi, operatori, decisioni e ripetizioni. Il percorso
 riprende l'organizzazione del capitolo JavaScript di riferimento e adatta
 regole, esempi ed esercizi al comportamento di PHP.
 
-Le **quattro guide** raccolgono **24 argomenti**, con spiegazioni, esempi
+Le **sei guide** raccolgono **26 argomenti**, con spiegazioni, esempi
 completi, output attesi, attività e riferimenti al manuale ufficiale PHP.
 Gli esercizi sono riuniti nella cartella `esercizi`.
 
@@ -18,6 +18,7 @@ Gli esercizi sono riuniti nella cartella `esercizi`.
 - Applicare operatori aritmetici, logici e di assegnazione.
 - Usare `??`, ternario e `isset()` distinguendo assenza, null e valori falsi.
 - Riconoscere le superglobali e l'origine dei dati della richiesta e dell'ambiente.
+- Costruire form HTML5 e distinguere postback e invio asincrono con `fetch()`.
 - Selezionare rami con `if`, `switch`, ternario e `match`.
 - Percorrere collezioni con `for`, `while`, `do-while` e `foreach`.
 - Trasformare, filtrare e aggregare array, gestendo anche dati vuoti.
@@ -30,6 +31,8 @@ Gli esercizi sono riuniti nella cartella `esercizi`.
 | [02 — Operatori](02-operatori.md) | 6 | Aritmetica, confronti, logica, null coalescing `??`, assegnazioni, unpacking, nullsafe e bit a bit |
 | [03 — Strutture condizionali](03-strutture_condizionali.md) | 5 | If, switch, ternario, `isset()`, `empty()`, dati facoltativi, match e destrutturazione |
 | [04 — Cicli e iterazioni](04-cicli_iterazioni.md) | 5 | Cicli base, foreach, break, continue, matrici e funzioni di array |
+| [05 — Form HTML5](05-form_html5.md) | 1 | Campi e attributi, GET e POST, selezioni multiple, file e controlli del browser |
+| [06 — Postback](06-postback.md) | 1 | Invio alla stessa pagina, ripresentazione del form, AJAX e Fetch API |
 
 ## Prerequisiti e ambiente
 
@@ -38,9 +41,10 @@ Completa prima [Introduzione a PHP](../01-Introduzione/README.md) e
 Il riferimento del corso è PHP 8.3. Per questi esempi non servono database,
 Composer o librerie esterne.
 
-Le guide sono in `docs/03-Sintassi_e_costrutti_di_base`; gli esempi eseguibili
-sono in `www/03-sintassi-e-costrutti-di-base/esempi`, suddivisi nelle stesse
-quattro sezioni. Non occorre copiare le guide nella cartella pubblica.
+Le guide sono in `docs/03-Sintassi_e_costrutti_di_base`. Gli esempi delle
+prime quattro guide sono in `www/03-sintassi-e-costrutti-di-base/esempi`.
+La guida sui form usa il laboratorio delle superglobali. Quella sul postback
+include una pagina PHP da provare nella propria copia del corso.
 
 ### Dal terminale
 
@@ -89,6 +93,7 @@ mostra come gli esempi vengono eseguiti nel browser.
 | Operatori | [Calcoli, confronti, configurazioni e permessi](esercizi/02-operatori.md) |
 | Condizioni | [Classificazioni, comandi e valori opzionali](esercizi/03-strutture_condizionali.md) |
 | Cicli | [Collezioni, ricerche, matrici e registro dei risultati](esercizi/04-cicli_iterazioni.md) |
+| Form e postback | [Prove con l'invio tradizionale e asincrono](esercizi/README.md#form-e-postback) |
 
 ## Per chi conosce JavaScript
 

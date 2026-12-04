@@ -56,12 +56,29 @@
         <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/03-Sintassi_e_costrutti_di_base/04-cicli_iterazioni.md">Cicli e iterazioni</a></li>
     </ul>
 
-    <h3>Indici dei prossimi capitoli</h3>
+    <h3>04 — Accesso a pagina riservata</h3>
     <ul>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/04-Accesso_a_pagina_riservata.md">04 — Accesso a pagina riservata (indice)</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Form_validation.md">05 — Form validation (indice)</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/06-Gestione_delle_sessioni_nelle_applicazioni_web.md">06 — Gestione delle sessioni nelle applicazioni web (indice)</a></li>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/07-Login_con_PHP_e_MySQL.md">07 — Login con PHP e MySQL (indice)</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/04-Accesso_a_pagina_riservata.md">Guide ed esercizi</a></li>
+        <li><a href="04-accesso-a-pagina-riservata/">Laboratorio di accesso per la singola richiesta</a></li>
+    </ul>
+
+    <h3>05 — Form validation</h3>
+    <ul>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Form_validation.md">Guide ed esercizi</a></li>
+        <li><a href="05-form-validation/">Laboratorio di iscrizione e validazione</a></li>
+    </ul>
+
+    <h3>06 — Gestione delle sessioni nelle applicazioni web</h3>
+    <ul>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/06-Gestione_delle_sessioni_nelle_applicazioni_web/README.md">Guide ed esercizi</a></li>
+        <li><a href="06-gestione-delle-sessioni/">Laboratorio di accesso, sessione e logout</a></li>
+        <li><a href="06-gestione-delle-sessioni/esempi/contatore.php">Contatore e preferenze</a></li>
+    </ul>
+
+    <h3>07 — Login con PHP e MySQL</h3>
+    <ul>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/07-Login_con_PHP_e_MySQL/README.md">Guide ed esercizi</a></li>
+        <li><a href="07-login-con-php-e-mysql/">Laboratorio di login con account MySQL</a></li>
     </ul>
 
     <h2>Esempi da eseguire</h2>

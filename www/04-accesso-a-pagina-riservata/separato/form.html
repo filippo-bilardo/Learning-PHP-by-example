@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form di accesso</title>
+</head>
+<body>
+    <main>
+        <h1>Form di accesso</h1>
+        <form action="verifica.php" method="post">
+            <p><label for="username">Username</label>
+                <input id="username" name="username" autocomplete="username" required></p>
+            <p><label for="password">Password</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" required></p>
+            <button type="submit">Accedi</button>
+        </form>
+        <p><a href="../">Esempio nella stessa pagina</a></p>
+    </main>
+</body>
+</html>

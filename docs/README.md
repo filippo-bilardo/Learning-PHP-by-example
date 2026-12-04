@@ -22,15 +22,12 @@ specifiche vengono utilizzati nelle attività che li richiedono.
 1. [Introduzione a PHP](01-Introduzione/README.md): linguaggio, modello client-server, HTTP, pagine statiche e dinamiche, sviluppo server-side.
 2. [Ambiente di sviluppo](02-Ambiente_di_sviluppo/README.md): Web4Student, php.ini, Apache, Nginx, XAMPP, GitHub Codespaces e altre soluzioni online.
 3. [Sintassi e costrutti di base](03-Sintassi_e_costrutti_di_base/README.md): variabili, tipi, operatori, strutture condizionali e cicli, con guide, esempi ed esercizi.
+4. [Accesso a pagina riservata](04-Accesso_a_pagina_riservata.md) — Form di login, controllo delle credenziali, esempi ed esercizi.
+5. [Form validation](05-Form_validation.md) — Validazione lato server, form di iscrizione ed esercizi sui dati ricevuti.
+6. [Gestione delle sessioni nelle applicazioni web](06-Gestione_delle_sessioni_nelle_applicazioni_web/README.md) — Stato tra richieste, pagine protette, durata della sessione e logout.
+7. [Login con PHP e MySQL](07-Login_con_PHP_e_MySQL/README.md) — Tabella utenti, PDO, query parametrizzate e verifica della password.
 
 ## Programma dei capitoli successivi
-
-### Indici dei capitoli in preparazione
-
-4. [Accesso a pagina riservata](04-Accesso_a_pagina_riservata.md): indice del percorso su form di login, controllo delle credenziali e risposta con contenuto riservato.
-5. [Form validation](05-Form_validation.md): indice del percorso su validazione lato server, campi obbligatori, tipi, valori consentiti e gestione degli errori.
-6. [Gestione delle sessioni nelle applicazioni web](06-Gestione_delle_sessioni_nelle_applicazioni_web.md): indice del percorso sulla persistenza dei dati tra richieste, `$_SESSION`, accesso a più pagine riservate, logout e scadenza.
-7. [Login con PHP e MySQL](07-Login_con_PHP_e_MySQL.md): indice del percorso su tabella utenti, PDO, query parametrizzate, hash delle password e integrazione con le sessioni.
 
 Gli argomenti seguenti descrivono il percorso previsto; le guide verranno
 collegate all'indice quando saranno disponibili.

@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS utenti (
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    username VARCHAR(30) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    attivo TINYINT UNSIGNED NOT NULL DEFAULT 1,
+    creato_il TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    CONSTRAINT utenti_username_unico UNIQUE (username),
+    CONSTRAINT utenti_stato_valido CHECK (attivo IN (0, 1))
+) ENGINE = InnoDB DEFAULT CHARACTER SET = utf8mb4;

@@ -1,6 +1,6 @@
 # Esercizi: sintassi e costrutti di base
 
-Gli esercizi seguono le quattro guide del capitolo. Per ogni attività prevedi
+Gli esercizi seguono le guide del capitolo. Per ogni attività prevedi
 il risultato prima di eseguire il codice, confrontalo con l'output ottenuto
 e prova anche i casi limite indicati nella traccia.
 
@@ -14,6 +14,18 @@ e prova anche i casi limite indicati nella traccia.
 Lavora in una cartella personale e conserva separati i file delle diverse
 attività. Dove richiesto, accompagna i sorgenti con una spiegazione delle
 scelte, dei tipi coinvolti e dei risultati osservati.
+
+## Form e postback
+
+1. Nel [laboratorio dei form HTML5](../05-form_html5.md#controlli-del-browser-e-prova-pratica),
+   confronta un campo vuoto, una checkbox non selezionata e un campo `disabled`.
+   Annota quali chiavi trovi nel POST.
+2. Nel [postback](../06-postback.md#esempio-eseguibile-nella-stessa-pagina),
+   invia un nome con spazi ai bordi e poi un nome di soli spazi. Annota il
+   messaggio, il codice HTTP e il valore riproposto nel campo.
+3. Aggiungi la variante `fetch()`. Confronta in **Network** il formato della
+   risposta con quello del postback tradizionale. Disattiva JavaScript e
+   verifica che il form invii ancora i dati.
 
 ---
 
