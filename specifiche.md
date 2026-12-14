@@ -197,11 +197,8 @@ per la struttura del corso.
 
 ## Indice proposto
 
-I primi cinque capitoli hanno materiali disponibili. Per i capitoli 06 e 07
-sono disponibili gli indici in
-`docs/06-Gestione_delle_sessioni_nelle_applicazioni_web.md` e
-`docs/07-Login_con_PHP_e_MySQL.md`.
-I capitoli dal 08 in poi costituiscono il programma futuro.
+I capitoli dal 01 al 08 hanno materiali disponibili.
+I capitoli dal 09 in poi costituiscono il programma futuro.
 
 | N. | Capitolo | Contenuti e risultato atteso |
 |---|---|---|
@@ -209,28 +206,29 @@ I capitoli dal 08 in poi costituiscono il programma futuro.
 | 02 | Ambiente di sviluppo | Web4Student, `php.ini`, Apache, Nginx, XAMPP, Git e GitHub, Codespaces e altre soluzioni online. Pubblicare Hello World e sincronizzare le copie di lavoro. |
 | 03 | Sintassi e costrutti di base | Sintassi, variabili, costanti, tipi, conversioni, superglobali, operatori, coalescenza nulla, ternario, isset, condizioni e cicli. Quattro guide unificate e attività raccolte nella cartella `esercizi`. |
 | 04 | Accesso a pagina riservata | Form di login, lettura dei dati POST, controllo delle credenziali dimostrative e generazione del contenuto nella richiesta corrente. Guide, esempi, esercizi e quiz disponibili. |
-| 05 | Form validation | Validazione lato server, tipi, formati, intervalli ed errori per campo. Guide, esempi, esercizi e quiz disponibili. |
-| 06 | Gestione delle sessioni nelle applicazioni web | Indice disponibile. Persistenza fra richieste, cookie identificativo, $_SESSION, accesso a più pagine riservate, logout, scadenza e sicurezza essenziale. |
-| 07 | Login con PHP e MySQL | Indice disponibile. Tabella utenti, collegamento PDO, query parametrizzate, hash delle password, verifica delle credenziali e integrazione con le sessioni. |
-| 08 | Funzioni e organizzazione del codice | Parametri, valori restituiti, tipi, scope, riferimenti, argomenti variadici, closure, arrow function e inclusione dei file. Scomporre un problema in funzioni verificabili. |
-| 09 | Stringhe, array, date e dati strutturati | Funzioni sulle stringhe e sugli array, ordinamento, ricerca, Unicode, date, fusi orari e JSON. Elaborare un elenco di attività con dati coerenti. |
-| 10 | File e persistenza semplice | Percorsi, lettura e scrittura, CSV e JSON, errori, permessi, concorrenza e limiti della persistenza su file. Salvare dati fuori dall'area pubblica. |
-| 11 | Programmazione a oggetti | Classi, oggetti, proprietà, costruttori, visibilità, incapsulamento, ereditarietà, interfacce, composizione, trait ed enum. Modellare attività e utenti. |
-| 12 | Composer, namespace e autoloading | Gestione delle dipendenze, `composer.json`, lock file, namespace e PSR-4. Preparare un progetto riproducibile senza inclusioni manuali ripetute. |
-| 13 | HTTP, pagine dinamiche e template | Richieste, risposte, header, codici di stato, redirect, gestione degli URL e template PHP. Separare elaborazione e presentazione. |
-| 14 | Form, validazione e upload | GET e POST, superglobali, campi facoltativi, validazione, escaping, messaggi di errore, Post/Redirect/Get e caricamento di file. Gestire input validi e non validi. |
-| 15 | Cookie e gestione avanzata dello stato | Approfondire il capitolo 06: opzioni dei cookie, configurazione, memorizzazione dello stato e accessi concorrenti. Valutare durata e comportamento nei diversi ambienti. |
-| 16 | Database relazionali con PDO | Connessione, configurazione, prepared statement, lettura dei risultati, transazioni ed errori. Eseguire query parametrizzate su MySQL o MariaDB. |
-| 17 | Applicazioni CRUD | Creazione, lettura, modifica e cancellazione, relazioni, filtri, ordinamento e paginazione. Gestire le attività con persistenza relazionale. |
-| 18 | Autenticazione e autorizzazione | Registrazione, hash delle password, login, logout, sessione autenticata, ruoli e controllo della proprietà dei dati. Distinguere riconoscimento dell'utente e permessi. |
-| 19 | Routing, controller e middleware | Front controller, instradamento, controller, middleware e separazione delle responsabilità. Riorganizzare l'applicazione senza dipendere da un framework. |
-| 20 | API REST e JSON | Risorse, metodi HTTP, codici di stato, validazione, errori, autenticazione, autorizzazione e consumo con `fetch` o client HTTP. Esporre le attività tramite API. |
-| 21 | Errori, logging e debug | Errori ed eccezioni, gestione centralizzata, log applicativi, diagnosi e debug con strumenti appropriati. Riprodurre e correggere un malfunzionamento. |
-| 22 | Testing | Test unitari, di integrazione e HTTP, fixture, database di test, isolamento e casi negativi. Verificare funzioni, persistenza e permessi. |
-| 23 | Architettura, servizi e accesso ai dati | Livelli applicativi, servizi, repository e dipendenze. Confrontare PDO, query builder e ORM; Doctrine come approfondimento successivo al percorso fondamentale. |
-| 24 | Sicurezza e prestazioni | Revisione di XSS, SQL injection, CSRF, sessioni, upload, percorsi, segreti e accessi; misurazione, cache e query inefficienti. Valutare il comportamento dell'applicazione nel suo insieme. |
-| 25 | Qualità, CI/CD e deployment | Stile, analisi statica, pipeline, configurazione degli ambienti, dipendenze, migrazioni, pubblicazione con Apache o Nginx e PHP-FPM, log e ripristino. Consegnare un'applicazione riproducibile. |
-| 26 | Progetto finale | Completare il gestore di attività con interfaccia web, API, autenticazione, database, test e documentazione; dimostrare i requisiti con prove ripetibili. |
+| 05 | Stringhe, espressioni regolari e funzioni | Stringhe UTF-8, quoting, conversioni e confronti; espressioni regolari PCRE; funzioni tipizzate, closure, librerie e casi di prova; separazione fra elaborazione e presentazione con template e viste. Guide, esempi, esercizi e quiz disponibili. |
+| 06 | Form validation | Perché e dove validare, controlli HTML5, acquisizione e normalizzazione, formati, numeri, date e scelte, errori per campo e output sicuro, casi limite e controlli JavaScript. Guide, esempi, esercizi e quiz disponibili. |
+| 07 | Gestione delle sessioni nelle applicazioni web | Guide, esempi, esercizi e quiz disponibili. Persistenza fra richieste, cookie identificativo, $_SESSION, accesso a più pagine riservate, logout, scadenza e sicurezza essenziale. |
+| 08 | Login con PHP e MySQL | Guide, esempi, esercizi e quiz disponibili. Tabella utenti, collegamento PDO, query parametrizzate, hash delle password, verifica delle credenziali e integrazione con le sessioni. |
+| 09 | Funzioni e organizzazione del codice | Parametri, valori restituiti, tipi, scope, riferimenti, argomenti variadici, closure, arrow function e inclusione dei file. Scomporre un problema in funzioni verificabili. |
+| 10 | Stringhe, array, date e dati strutturati | Funzioni sulle stringhe e sugli array, ordinamento, ricerca, Unicode, date, fusi orari e JSON. Elaborare un elenco di attività con dati coerenti. |
+| 11 | File e persistenza semplice | Percorsi, lettura e scrittura, CSV e JSON, errori, permessi, concorrenza e limiti della persistenza su file. Salvare dati fuori dall'area pubblica. |
+| 12 | Programmazione a oggetti | Classi, oggetti, proprietà, costruttori, visibilità, incapsulamento, ereditarietà, interfacce, composizione, trait ed enum. Modellare attività e utenti. |
+| 13 | Composer, namespace e autoloading | Gestione delle dipendenze, `composer.json`, lock file, namespace e PSR-4. Preparare un progetto riproducibile senza inclusioni manuali ripetute. |
+| 14 | HTTP, pagine dinamiche e template | Richieste, risposte, header, codici di stato, redirect, gestione degli URL e template PHP. Separare elaborazione e presentazione. |
+| 15 | Form, validazione e upload | GET e POST, superglobali, campi facoltativi, validazione, escaping, messaggi di errore, Post/Redirect/Get e caricamento di file. Gestire input validi e non validi. |
+| 16 | Cookie e gestione avanzata dello stato | Approfondire il capitolo 07: opzioni dei cookie, configurazione, memorizzazione dello stato e accessi concorrenti. Valutare durata e comportamento nei diversi ambienti. |
+| 17 | Database relazionali con PDO | Connessione, configurazione, prepared statement, lettura dei risultati, transazioni ed errori. Eseguire query parametrizzate su MySQL o MariaDB. |
+| 18 | Applicazioni CRUD | Creazione, lettura, modifica e cancellazione, relazioni, filtri, ordinamento e paginazione. Gestire le attività con persistenza relazionale. |
+| 19 | Autenticazione e autorizzazione | Registrazione, hash delle password, login, logout, sessione autenticata, ruoli e controllo della proprietà dei dati. Distinguere riconoscimento dell'utente e permessi. |
+| 20 | Routing, controller e middleware | Front controller, instradamento, controller, middleware e separazione delle responsabilità. Riorganizzare l'applicazione senza dipendere da un framework. |
+| 21 | API REST e JSON | Risorse, metodi HTTP, codici di stato, validazione, errori, autenticazione, autorizzazione e consumo con `fetch` o client HTTP. Esporre le attività tramite API. |
+| 22 | Errori, logging e debug | Errori ed eccezioni, gestione centralizzata, log applicativi, diagnosi e debug con strumenti appropriati. Riprodurre e correggere un malfunzionamento. |
+| 23 | Testing | Test unitari, di integrazione e HTTP, fixture, database di test, isolamento e casi negativi. Verificare funzioni, persistenza e permessi. |
+| 24 | Architettura, servizi e accesso ai dati | Livelli applicativi, servizi, repository e dipendenze. Confrontare PDO, query builder e ORM; Doctrine come approfondimento successivo al percorso fondamentale. |
+| 25 | Sicurezza e prestazioni | Revisione di XSS, SQL injection, CSRF, sessioni, upload, percorsi, segreti e accessi; misurazione, cache e query inefficienti. Valutare il comportamento dell'applicazione nel suo insieme. |
+| 26 | Qualità, CI/CD e deployment | Stile, analisi statica, pipeline, configurazione degli ambienti, dipendenze, migrazioni, pubblicazione con Apache o Nginx e PHP-FPM, log e ripristino. Consegnare un'applicazione riproducibile. |
+| 27 | Progetto finale | Completare il gestore di attività con interfaccia web, API, autenticazione, database, test e documentazione; dimostrare i requisiti con prove ripetibili. |
 
 Gli argomenti di sicurezza, gestione degli errori e verifica vanno introdotti
 nel momento in cui servono e poi approfonditi nei capitoli dedicati. I primi

@@ -155,4 +155,4 @@ confronta metodo, corpo, codice e formato. Nel postback tradizionale vedrai
 una risposta HTML che sostituisce la pagina. Con `fetch()` vedrai la risposta
 JSON e cambierà soltanto il messaggio sotto il form.
 
-[Guida precedente — Form HTML5](05-form_html5.md) · [Indice del capitolo](README.md) · [Inizia il capitolo 05 — Form validation](../05-Form_validation/README.md)
+[Guida precedente — Form HTML5](05-form_html5.md) · [Indice del capitolo](README.md) · [Inizia il capitolo 05 — Stringhe, espressioni regolari e funzioni](../05-Stringhe_espressioni_regolari_e_funzioni/README.md)

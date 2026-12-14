@@ -62,24 +62,30 @@
         <li><a href="04-accesso-a-pagina-riservata/">Laboratorio di accesso per la singola richiesta</a></li>
     </ul>
 
-    <h3>05 — Form validation</h3>
+    <h3>05 — Stringhe, espressioni regolari e funzioni</h3>
     <ul>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Form_validation/README.md">Guide ed esercizi</a></li>
-        <li><a href="05-form-validation/esempi/">Esempi su stringhe, funzioni, regex e validazione HTML5, PHP e JavaScript</a></li>
-        <li><a href="05-form-validation/">Laboratorio di iscrizione e validazione</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Stringhe_espressioni_regolari_e_funzioni/README.md">Guide ed esercizi</a></li>
+        <li><a href="05-stringhe-espressioni-regolari-e-funzioni/esempi/">Esempi su stringhe, regex, funzioni e separazione fra PHP e HTML</a></li>
     </ul>
 
-    <h3>06 — Gestione delle sessioni nelle applicazioni web</h3>
+    <h3>06 — Form validation</h3>
     <ul>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/06-Gestione_delle_sessioni_nelle_applicazioni_web/README.md">Guide ed esercizi</a></li>
-        <li><a href="06-gestione-delle-sessioni/">Laboratorio di accesso, sessione e logout</a></li>
-        <li><a href="06-gestione-delle-sessioni/esempi/contatore.php">Contatore e preferenze</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/06-Form_validation/README.md">Guide ed esercizi</a></li>
+        <li><a href="06-form-validation/esempi/">Esempi di validazione HTML5, PHP e JavaScript</a></li>
+        <li><a href="06-form-validation/">Laboratorio di iscrizione e validazione</a></li>
     </ul>
 
-    <h3>07 — Login con PHP e MySQL</h3>
+    <h3>07 — Gestione delle sessioni nelle applicazioni web</h3>
     <ul>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/07-Login_con_PHP_e_MySQL/README.md">Guide ed esercizi</a></li>
-        <li><a href="07-login-con-php-e-mysql/">Laboratorio di login con account MySQL</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/07-Gestione_delle_sessioni_nelle_applicazioni_web/README.md">Guide ed esercizi</a></li>
+        <li><a href="07-gestione-delle-sessioni/">Laboratorio di accesso, sessione e logout</a></li>
+        <li><a href="07-gestione-delle-sessioni/esempi/contatore.php">Contatore e preferenze</a></li>
+    </ul>
+
+    <h3>08 — Login con PHP e MySQL</h3>
+    <ul>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/08-Login_con_PHP_e_MySQL/README.md">Guide ed esercizi</a></li>
+        <li><a href="08-login-con-php-e-mysql/">Laboratorio di login con account MySQL</a></li>
     </ul>
 
     <h2>Esempi da eseguire</h2>

@@ -1,0 +1,17 @@
+/* Stile minimo condiviso dagli esempi del capitolo 05. */
+body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 0 auto; max-width: 48rem; padding: 1rem; }
+label { display: block; font-weight: 600; }
+input:not([type="checkbox"]), select, textarea { box-sizing: border-box; font: inherit; padding: .35rem; width: 100%; }
+small { display: block; }
+.aiuto { color: #555; }
+/* Il messaggio d'errore è sempre un testo: il colore è solo un rinforzo. */
+.errore { color: #b00020; font-weight: 600; }
+.errore:empty { display: none; }
+[aria-invalid="true"] { border: 2px solid #b00020; }
+.riepilogo-errori { border: 2px solid #b00020; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: .3rem .5rem; text-align: left; vertical-align: top; }
+code, pre { background: #f4f4f4; }
+pre { overflow-x: auto; padding: .5rem; }
+.ok { color: #1b5e20; font-weight: 600; }
+.ko { color: #b00020; font-weight: 600; }

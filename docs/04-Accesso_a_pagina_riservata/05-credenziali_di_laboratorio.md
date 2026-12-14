@@ -20,7 +20,7 @@ della risposta contiene i campi, mentre l'account di prova si legge nella
 guida o nel sorgente PHP del repository. In una copia personale cambia lo
 username atteso in `grace` e verifica quale nome consente l'accesso, a parità
 di password. Aggiorna anche il saluto per mantenerlo coerente.
-[Login con PHP e MySQL](../07-Login_con_PHP_e_MySQL.md)
+[Login con PHP e MySQL](../08-Login_con_PHP_e_MySQL/README.md)
 
 ---
 
