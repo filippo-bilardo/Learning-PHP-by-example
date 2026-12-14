@@ -31,4 +31,4 @@
 29. **A. Nella validazione PHP, controllando insieme scelta e note** — La regola dipende da due campi. Un vincolo sempre attivo sul browser non rispetterebbe il caso `php` e resta necessario il controllo PHP.
 30. **D. Risposta 400 con errore associato al campo e riepilogo assente** — Un errore di campo deve comparire accanto al modulo. Il riepilogo è riservato ai POST validi e 405 riguarda il metodo.
 
-[Torna al quiz](README.md) · [Indice del capitolo](../../05-Form_validation.md)
+[Torna al quiz](README.md) · [Indice del capitolo](../README.md)

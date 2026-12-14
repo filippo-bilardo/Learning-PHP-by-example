@@ -47,4 +47,4 @@ laboratorio assente nello stesso invio. Apri entrambi i link e controlla i
 rispettivi identificativi `email` e `laboratorio`. Il riepilogo finale deve
 ancora essere generato solo quando non ci sono errori.
 
-[Torna agli esercizi](../esercizi/README.md) · [Indice del capitolo](../../05-Form_validation.md)
+[Torna agli esercizi](../esercizi/README.md) · [Indice del capitolo](../README.md)

@@ -15,7 +15,7 @@ Estendi il primo accesso riservato per conservare l’identità dell’utente du
 
 - [Ripasso dei form HTML](../03-Sintassi_e_costrutti_di_base/05-form_html5.md)
 - [Accesso a una pagina riservata](../04-Accesso_a_pagina_riservata/01-il_problema_dell_accesso_riservato.md)
-- [Validazione dei form](../05-Form_validation/01-perche_validare_un_form.md)
+- [Validazione dei form](../05-Form_validation/README.md)
 - PHP 8.3, un browser e un ambiente di laboratorio. Per il capitolo 06 bastano il server locale e le sessioni PHP.
 
 ## Guide
@@ -44,4 +44,4 @@ Estendi il primo accesso riservato per conservare l’identità dell’utente du
 
 ---
 
-[Capitolo precedente — Form validation](../05-Form_validation/01-perche_validare_un_form.md) · [Capitolo successivo — Login con PHP e MySQL](../07-Login_con_PHP_e_MySQL/README.md) · [Indice del corso](../README.md)
+[Capitolo precedente — Form validation](../05-Form_validation/README.md) · [Capitolo successivo — Login con PHP e MySQL](../07-Login_con_PHP_e_MySQL/README.md) · [Indice del corso](../README.md)

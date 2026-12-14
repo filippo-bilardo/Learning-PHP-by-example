@@ -13,7 +13,7 @@ Sostituisci le credenziali fisse del capitolo 06 con account in MySQL. Parti da 
 
 ## Prerequisiti e ambiente
 
-- [Validazione dei form](../05-Form_validation/01-perche_validare_un_form.md)
+- [Validazione dei form](../05-Form_validation/README.md)
 - [Gestione delle sessioni](../06-Gestione_delle_sessioni_nelle_applicazioni_web/README.md)
 - [Ambiente Codespaces con MySQL](../../.devcontainer/README.md)
 - PHP 8.3, un browser e un ambiente di laboratorio. Per il capitolo 07 occorrono MySQL e il driver `pdo_mysql`.

@@ -14,7 +14,7 @@ L'esempio accetta fino a 72 byte per la compatibilità con bcrypt usato da `PASS
 
 ## Seguire due richieste
 
-Su un POST con token valido, `username` vuoto dà `422` prima di interrogare MySQL. Un login con dati del formato giusto ma credenziali errate arriva al database e dà `403`. Il programma può ripresentare il nome utente dopo codifica HTML. Il campo password torna vuoto: una nuova prova richiede che sia reinserita. [Acquisizione dei dati nel capitolo 05](../05-Form_validation/03-acquisire_i_dati.md)
+Su un POST con token valido, `username` vuoto dà `422` prima di interrogare MySQL. Un login con dati del formato giusto ma credenziali errate arriva al database e dà `403`. Il programma può ripresentare il nome utente dopo codifica HTML. Il campo password torna vuoto: una nuova prova richiede che sia reinserita. [Acquisizione dei dati nel capitolo 05](../05-Form_validation/06-acquisire_e_normalizzare_i_dati.md)
 
 ---
 

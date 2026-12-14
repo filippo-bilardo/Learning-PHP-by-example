@@ -98,4 +98,20 @@ In PowerShell usa `curl.exe` se `curl` è un alias. Attendi, rispettivamente,
 
 Confronta il tuo lavoro con le [soluzioni commentate](../soluzioni/README.md).
 
-[Torna al capitolo](../../05-Form_validation.md)
+## Esercizi guidati delle guide 01–11
+
+Questi esercizi costruiscono passo per passo la **gestione dell'anagrafica
+utenti** in `www/cap05-esercizi/`: prima gli strumenti (stringhe, funzioni,
+regex), poi il form con i tre livelli di validazione. Svolgili in ordine.
+
+| N. | Esercizio | Guida | File prodotti |
+|---|---|---|---|
+| 01 | [La scheda del nome](01-la_scheda_del_nome.md) | [01](../01-le_stringhe_in_php.md) | `scheda-nome.php` |
+| 02 | [Scrivere e provare i validatori](02-scrivere_e_provare_i_validatori.md) | [02](../02-le_funzioni_in_php.md) | `validatori.php`, `test-validatori.php` |
+| 03 | [Regex per i dati anagrafici](03-regex_per_i_dati_anagrafici.md) | [03](../03-le_espressioni_regolari_in_php.md) | `validatori.php` ampliato |
+| 04 | [Il form anagrafico in HTML5](04-form_anagrafico_in_html5.md) | [05](../05-validazione_dei_dati_in_html5.md) | `anagrafica.php` |
+| 05 | [Validare l'anagrafica in PHP](05-validare_l_anagrafica_in_php.md) | [06](../06-acquisire_e_normalizzare_i_dati.md)–[08](../08-errori_risposta_e_output_sicuro.md) | `anagrafica.php` con validazione |
+| 06 | [Controlli JavaScript sull'anagrafica](06-controlli_javascript_sull_anagrafica.md) | [11](../11-validazione_lato_client_con_javascript.md) | `anagrafica.js`, `anagrafica.css` |
+| 07 | [Riorganizzare una pagina mescolata](07-riorganizzare_una_pagina_mescolata.md) | [09](../09-separare_php_e_html.md) | `newsletter/` con controllore, logica e viste |
+
+[Torna al capitolo](../README.md)

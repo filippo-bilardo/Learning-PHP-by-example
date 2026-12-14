@@ -23,7 +23,7 @@ specifiche vengono utilizzati nelle attività che li richiedono.
 2. [Ambiente di sviluppo](02-Ambiente_di_sviluppo/README.md): Web4Student, php.ini, Apache, Nginx, XAMPP, GitHub Codespaces e altre soluzioni online.
 3. [Sintassi e costrutti di base](03-Sintassi_e_costrutti_di_base/README.md): variabili, tipi, operatori, strutture condizionali e cicli, con guide, esempi ed esercizi.
 4. [Accesso a pagina riservata](04-Accesso_a_pagina_riservata.md) — Form di login, controllo delle credenziali, esempi ed esercizi.
-5. [Form validation](05-Form_validation.md) — Validazione lato server, form di iscrizione ed esercizi sui dati ricevuti.
+5. [Form validation](05-Form_validation/README.md) — Validazione lato server, stringhe, funzioni ed espressioni regolari, controlli HTML5 e JavaScript, form di iscrizione e anagrafica.
 6. [Gestione delle sessioni nelle applicazioni web](06-Gestione_delle_sessioni_nelle_applicazioni_web/README.md) — Stato tra richieste, pagine protette, durata della sessione e logout.
 7. [Login con PHP e MySQL](07-Login_con_PHP_e_MySQL/README.md) — Tabella utenti, PDO, query parametrizzate e verifica della password.
 

@@ -64,7 +64,8 @@
 
     <h3>05 — Form validation</h3>
     <ul>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Form_validation.md">Guide ed esercizi</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/05-Form_validation/README.md">Guide ed esercizi</a></li>
+        <li><a href="05-form-validation/esempi/">Esempi su stringhe, funzioni, regex e validazione HTML5, PHP e JavaScript</a></li>
         <li><a href="05-form-validation/">Laboratorio di iscrizione e validazione</a></li>
     </ul>
 

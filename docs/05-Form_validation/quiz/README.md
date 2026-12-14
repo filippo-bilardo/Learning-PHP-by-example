@@ -218,4 +218,4 @@ Scegli una risposta per ogni domanda. Poi consulta le [soluzioni commentate](sol
 - C. Il solo cambio di colore del form
 - D. Risposta 400 con errore associato al campo e riepilogo assente
 
-[Indice del capitolo](../../05-Form_validation.md)
+[Indice del capitolo](../README.md)

@@ -111,4 +111,4 @@ mostra come osservare i metadati in `$_FILES`. La gestione del caricamento
 richiede poi controlli su esito, dimensioni e tipo.
 [Sorgente del laboratorio](../../www/03-sintassi-e-costrutti-di-base/esempi/01_Variabili_TipiDati/06_Superglobali.php)
 
-[Indice del capitolo](README.md) · [Guida successiva — Postback](06-postback.md) · [Inizia il capitolo 05 — Form validation](../05-Form_validation/01-perche_validare_un_form.md)
+[Indice del capitolo](README.md) · [Guida successiva — Postback](06-postback.md) · [Inizia il capitolo 05 — Form validation](../05-Form_validation/README.md)

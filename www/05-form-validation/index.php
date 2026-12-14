@@ -91,6 +91,7 @@ $iscrizioneValida = $inviato && $errori === [];
             <ul>
                 <li><a href="nome-email.php">Validare nome ed email</a></li>
                 <li><a href="quantita.php">Validare una quantità</a></li>
+                <li><a href="esempi/">Esempi delle guide 01–11</a></li>
             </ul>
         </nav>
     </main>

@@ -53,4 +53,28 @@ Sorgenti [index.php](../../../www/05-form-validation/index.php),
 [iscrizione.php](../../../www/05-form-validation/iscrizione.php) e
 [supporto.php](../../../www/05-form-validation/supporto.php).
 
-[Torna al capitolo](../../05-Form_validation.md) · [Esercizi](../esercizi/README.md)
+## Esempi guidati delle guide 01–11
+
+Ogni esempio ha una pagina di spiegazione e un sorgente eseguibile in
+`www/05-form-validation/esempi/`. L'elenco eseguibile è in
+`http://127.0.0.1:8000/05-form-validation/esempi/`. Gli esempi 01, 02, 05 e 06
+usano le funzioni `mb_` dell'estensione mbstring quando è disponibile.
+
+| N. | Esempio | Guida | URL |
+|---|---|---|---|
+| 01 | [Operazioni sulle stringhe](01-operazioni_sulle_stringhe.md) | [01](../01-le_stringhe_in_php.md) | `/05-form-validation/esempi/01-stringhe.php` |
+| 02 | [Libreria di funzioni di validazione](02-libreria_di_funzioni_di_validazione.md) | [02](../02-le_funzioni_in_php.md) | `/05-form-validation/esempi/02-funzioni.php` |
+| 03 | [Banco di prova delle regex](03-banco_di_prova_delle_regex.md) | [03](../03-le_espressioni_regolari_in_php.md) | `/05-form-validation/esempi/03-regex.php` |
+| 04 | [Form di registrazione in HTML5](04-form_di_registrazione_in_html5.md) | [05](../05-validazione_dei_dati_in_html5.md) | `/05-form-validation/esempi/04-registrazione-html5.php` |
+| 05 | [Validazione della registrazione in PHP](05-validazione_della_registrazione_in_php.md) | [06](../06-acquisire_e_normalizzare_i_dati.md)–[08](../08-errori_risposta_e_output_sicuro.md) | `/05-form-validation/esempi/05-registrazione-php.php` |
+| 06 | [Validazione con JavaScript](06-validazione_con_javascript.md) | [11](../11-validazione_lato_client_con_javascript.md) | `/05-form-validation/esempi/06-registrazione-js.php` |
+| 07 | [Separare PHP e HTML](07-separare_php_e_html.md) | [09](../09-separare_php_e_html.md) | `/05-form-validation/esempi/07-contatti.php` e `07-contatti-mescolato.php` |
+
+Gli esempi 04, 05 e 06 condividono lo stesso modulo di registrazione al
+gestore di attività: [registrazione-form.php](../../../www/05-form-validation/esempi/registrazione-form.php)
+(template), [registrazione.php](../../../www/05-form-validation/esempi/registrazione.php)
+(regole) e [validazione.php](../../../www/05-form-validation/esempi/validazione.php)
+(funzioni). Confrontandoli si vede che cosa aggiunge ciascun livello di
+validazione.
+
+[Torna al capitolo](../README.md) · [Esercizi](../esercizi/README.md)
