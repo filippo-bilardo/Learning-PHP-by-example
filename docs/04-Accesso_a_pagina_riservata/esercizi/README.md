@@ -98,4 +98,4 @@ Consegna i file modificati e la tabella delle verifiche. Per l'esercizio
 intermedio usa l'escaping HTML del laboratorio di osservazione.
 [Soluzioni commentate](../soluzioni/README.md)
 
-[Torna al capitolo](../../04-Accesso_a_pagina_riservata.md)
+[Torna al capitolo](../README.md)

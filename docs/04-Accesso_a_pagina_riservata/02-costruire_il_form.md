@@ -34,4 +34,4 @@ controlli, perché può ricevere la richiesta anche da un altro client.
 
 ---
 
-[Guida precedente](01-il_problema_dell_accesso_riservato.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](03-ricevere_i_dati.md)
+[Guida precedente](01-il_problema_dell_accesso_riservato.md) · [Indice del capitolo](README.md) · [Guida successiva](03-ricevere_i_dati.md)

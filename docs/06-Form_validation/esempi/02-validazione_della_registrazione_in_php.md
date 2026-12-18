@@ -14,7 +14,7 @@ dei dati accettati.
 |---|---|
 | [02-registrazione-php.php](../../../www/06-form-validation/esempi/02-registrazione-php.php) | Controller: metodo, validazione, codice HTTP, scelta fra form e riepilogo |
 | [registrazione.php](../../../www/06-form-validation/esempi/registrazione.php) | Costanti delle regole e `validaRegistrazione()` |
-| [validazione.php](../../../www/06-form-validation/esempi/validazione.php) | Funzioni generiche dell'[esempio 03 del capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/esempi/03-libreria_di_funzioni_di_validazione.md) |
+| [validazione.php](../../../www/06-form-validation/esempi/validazione.php) | Funzioni generiche dell'[esempio 04 del capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/esempi/04-libreria_di_funzioni_di_validazione.md) |
 | [registrazione-form.php](../../../www/06-form-validation/esempi/registrazione-form.php) | Template del form con riepilogo degli errori |
 
 | Richiesta | Risultato |

@@ -42,4 +42,4 @@ Sorgenti [form.html](../../../www/04-accesso-a-pagina-riservata/separato/form.ht
 [verifica.php](../../../www/04-accesso-a-pagina-riservata/separato/verifica.php)
 e [accesso.php](../../../www/04-accesso-a-pagina-riservata/accesso.php).
 
-[Torna al capitolo](../../04-Accesso_a_pagina_riservata.md) · [Esercizi](../esercizi/README.md)
+[Torna al capitolo](../README.md) · [Esercizi](../esercizi/README.md)

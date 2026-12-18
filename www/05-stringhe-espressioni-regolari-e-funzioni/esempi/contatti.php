@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /*
- * Logica del modulo contatti (esempio 04, guida 04).
+ * Logica del modulo contatti (esempio 05, guida 04).
  * Solo costanti e funzioni: nessun output, nessuna lettura di $_POST.
  */
 

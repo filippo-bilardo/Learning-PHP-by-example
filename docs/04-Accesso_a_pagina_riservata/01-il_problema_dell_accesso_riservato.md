@@ -23,4 +23,4 @@ ragionamento con una password errata. Quale HTML riceve il browser nei due casi?
 
 ---
 
-[Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](02-costruire_il_form.md)
+[Indice del capitolo](README.md) · [Guida successiva](02-costruire_il_form.md)

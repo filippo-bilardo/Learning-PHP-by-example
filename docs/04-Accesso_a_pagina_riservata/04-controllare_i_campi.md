@@ -32,4 +32,4 @@ il programma segnala un campo vuoto? In quale arriva al confronto?
 
 ---
 
-[Guida precedente](03-ricevere_i_dati.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](05-credenziali_di_laboratorio.md)
+[Guida precedente](03-ricevere_i_dati.md) · [Indice del capitolo](README.md) · [Guida successiva](05-credenziali_di_laboratorio.md)

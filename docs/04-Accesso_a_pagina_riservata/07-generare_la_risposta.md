@@ -23,4 +23,4 @@ con quelli del `POST` corretto. Entrambi restituiscono 200, con pagine diverse.
 
 ---
 
-[Guida precedente](06-verificare_le_credenziali.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](08-mostrare_il_contenuto_riservato.md)
+[Guida precedente](06-verificare_le_credenziali.md) · [Indice del capitolo](README.md) · [Guida successiva](08-mostrare_il_contenuto_riservato.md)

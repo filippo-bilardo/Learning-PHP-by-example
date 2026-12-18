@@ -24,7 +24,7 @@ Gli esempi usano un piccolo form con alcuni controlli sui dati, come il
 
 ## 1. Il problema: una pagina mescolata
 
-L'[esempio 04](esempi/04-separare_php_e_html.md) contiene lo stesso modulo
+L'[esempio 05](esempi/05-separare_php_e_html.md) contiene lo stesso modulo
 contatti scritto in due modi. Questa è una parte della versione mescolata:
 
 ```php
@@ -253,12 +253,12 @@ markup dentro stringhe PHP, cioè il problema di partenza.
 ## 4. Tre file con tre responsabilità
 
 Quando la pagina cresce, le due parti si spostano in file diversi.
-L'esempio 04 usa questa struttura:
+L'esempio 05 usa questa struttura:
 
 ```text
 supporto.php               testoRicevuto() e h() (paragrafo 2)
 esempi/
-├── 04-contatti.php        controllore: richiesta → logica → vista
+├── 05-contatti.php        controllore: richiesta → logica → vista
 ├── contatti.php           logica: costanti e validaContatto(), nessun output
 ├── validazione.php        libreria di validatori riutilizzabili (guida 03)
 ├── vista.php              vista(), selezionato(), spuntato(); include ../supporto.php
@@ -272,7 +272,7 @@ esempi/
 | File | Responsabilità | Contiene HTML? | Legge `$_POST`? |
 |---|---|---|---|
 | **Logica** (`contatti.php`) | Regole del modulo | No | No: riceve un array |
-| **Controllore** (`04-contatti.php`) | Coordina richiesta, logica e risposta | No | Sì, solo qui |
+| **Controllore** (`05-contatti.php`) | Coordina richiesta, logica e risposta | No | Sì, solo qui |
 | **Viste** (`viste/*.php`) | Aspetto della pagina | Sì | No |
 
 ### La logica
@@ -526,7 +526,7 @@ Lo schema controllore–logica–vista anticipa il pattern **MVC**
 
 ## Prova tu
 
-1. Apri le due versioni dell'esempio 04 e invia gli stessi dati errati con
+1. Apri le due versioni dell'esempio 05 e invia gli stessi dati errati con
    la scheda Rete aperta: confronta codice di stato e sorgente HTML.
 2. Ripeti con curl le tre prove della tabella del paragrafo 1.
 3. Aggiungi al modulo contatti un campo facoltativo «Classe» (per esempio
@@ -553,7 +553,7 @@ Lo schema controllore–logica–vista anticipa il pattern **MVC**
 
 ## Esempio ed esercizio
 
-- [Esempio 04 — Separare PHP e HTML](esempi/04-separare_php_e_html.md)
+- [Esempio 05 — Separare PHP e HTML](esempi/05-separare_php_e_html.md)
 - [Esercizio guidato 05 — Riorganizzare una pagina mescolata](esercizi/05-riorganizzare_una_pagina_mescolata.md)
 
 ## Riferimenti

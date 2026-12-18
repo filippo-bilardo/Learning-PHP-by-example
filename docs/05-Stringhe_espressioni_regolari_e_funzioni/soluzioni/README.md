@@ -92,7 +92,7 @@ Struttura della cartella `targhe/`. Come nell'esercizio guidato 05, in
 targhe/
 ├── index.php        controllore
 ├── logica.php       targaNormalizzata() dell'esercizio intermedio
-├── vista.php        copia di vista.php dell'esempio 04, che include ../validatori.php
+├── vista.php        copia di vista.php dell'esempio 05, che include ../validatori.php
 └── viste/
     ├── pagina.php   layout
     └── targhe.php   form e tabella

@@ -70,7 +70,7 @@ I tre esempi condividono lo stesso modulo di registrazione al gestore di
 attività: [registrazione-form.php](../../../www/06-form-validation/esempi/registrazione-form.php)
 (template), [registrazione.php](../../../www/06-form-validation/esempi/registrazione.php)
 (regole) e [validazione.php](../../../www/06-form-validation/esempi/validazione.php)
-(funzioni, copia della libreria dell'[esempio 03 del capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/esempi/03-libreria_di_funzioni_di_validazione.md)).
+(funzioni, copia della libreria dell'[esempio 04 del capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/esempi/04-libreria_di_funzioni_di_validazione.md)).
 Confrontandoli si vede che cosa aggiunge ciascun livello di validazione.
 
 Gli esempi su stringhe, espressioni regolari, funzioni e separazione fra PHP

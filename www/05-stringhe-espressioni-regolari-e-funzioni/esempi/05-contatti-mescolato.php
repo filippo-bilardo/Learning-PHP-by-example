@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /*
- * Esempio 04 — La stessa pagina di 04-contatti.php scritta MESCOLANDO
+ * Esempio 05 — La stessa pagina di 05-contatti.php scritta MESCOLANDO
  * elaborazione e HTML. Funziona, ma mostra i problemi descritti nella
  * guida 04: HTML dentro stringhe PHP, controlli sparsi fra le stampe,
  * codice HTTP che non si può più impostare, logica non riutilizzabile,
@@ -13,9 +13,9 @@ declare(strict_types=1);
 require_once __DIR__ . '/validazione.php';
 
 echo '<!doctype html><html lang="it"><head><meta charset="utf-8">';
-echo '<title>07 — Scrivi alla redazione (versione mescolata)</title>';
+echo '<title>05 — Scrivi alla redazione (versione mescolata)</title>';
 echo '<link rel="stylesheet" href="stile.css"></head><body><main>';
-echo '<h1>07 — Scrivi alla redazione (versione mescolata)</h1>';
+echo '<h1>05 — Scrivi alla redazione (versione mescolata)</h1>';
 
 $argomenti = ['lezioni' => 'Lezioni ed esercizi', 'laboratorio' => 'Laboratorio', 'altro' => 'Altro'];
 $ok = true;
@@ -53,12 +53,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         echo '<dt>Email</dt><dd>' . htmlspecialchars($email) . '</dd>';
         echo '<dt>Argomento</dt><dd>' . htmlspecialchars($argomenti[$argomento]) . '</dd>';
         echo '<dt>Messaggio</dt><dd>' . nl2br(htmlspecialchars(trim($messaggio))) . '</dd></dl>';
-        echo '<p><a href="04-contatti-mescolato.php">Scrivi un altro messaggio</a></p>';
+        echo '<p><a href="05-contatti-mescolato.php">Scrivi un altro messaggio</a></p>';
     }
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !$ok) {
-    echo '<form method="post" action="04-contatti-mescolato.php" novalidate>';
+    echo '<form method="post" action="05-contatti-mescolato.php" novalidate>';
     echo '<p><label for="nome">Nome e cognome</label><input id="nome" name="nome" value="'
         . htmlspecialchars($_POST['nome'] ?? '') . '"></p>';
     echo '<p><label for="email">Email</label><input id="email" name="email" type="email" value="'

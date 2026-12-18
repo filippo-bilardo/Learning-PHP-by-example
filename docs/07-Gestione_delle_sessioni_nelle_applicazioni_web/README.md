@@ -14,7 +14,7 @@ Estendi il primo accesso riservato per conservare l’identità dell’utente du
 ## Prerequisiti e ambiente
 
 - [Ripasso dei form HTML](../03-Sintassi_e_costrutti_di_base/05-form_html5.md)
-- [Accesso a una pagina riservata](../04-Accesso_a_pagina_riservata/01-il_problema_dell_accesso_riservato.md)
+- [Accesso a una pagina riservata](../04-Accesso_a_pagina_riservata/README.md)
 - [Validazione dei form](../06-Form_validation/README.md)
 - PHP 8.3, un browser e un ambiente di laboratorio. Per il capitolo 07 bastano il server locale e le sessioni PHP.
 

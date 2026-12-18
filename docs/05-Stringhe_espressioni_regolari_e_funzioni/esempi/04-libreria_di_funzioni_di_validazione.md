@@ -1,4 +1,4 @@
-# Esempio 03 — Libreria di funzioni di validazione
+# Esempio 04 — Libreria di funzioni di validazione
 
 Guida di riferimento: [03 — Le funzioni in PHP](../03-le_funzioni_in_php.md).
 
@@ -13,10 +13,10 @@ risultato ottenuto, esito.
 | File | Ruolo |
 |---|---|
 | [validazione.php](../../../www/05-stringhe-espressioni-regolari-e-funzioni/esempi/validazione.php) | Libreria: nessun output, solo funzioni |
-| [03-funzioni.php](../../../www/05-stringhe-espressioni-regolari-e-funzioni/esempi/03-funzioni.php) | Pagina con i casi di prova |
+| [04-funzioni.php](../../../www/05-stringhe-espressioni-regolari-e-funzioni/esempi/04-funzioni.php) | Pagina con i casi di prova |
 | [supporto.php](../../../www/05-stringhe-espressioni-regolari-e-funzioni/supporto.php) | `testoRicevuto()` e `h()`, inclusi dalla libreria |
 
-`GET http://127.0.0.1:8000/05-stringhe-espressioni-regolari-e-funzioni/esempi/03-funzioni.php` → 200,
+`GET http://127.0.0.1:8000/05-stringhe-espressioni-regolari-e-funzioni/esempi/04-funzioni.php` → 200,
 con il messaggio «Casi superati: 21 su 21».
 
 ## Le funzioni della libreria
@@ -75,4 +75,4 @@ il risultato atteso è `null`.
 
 ---
 
-[Esempio precedente](02-banco_di_prova_delle_regex.md) · [Esempi del capitolo](README.md) · [Esempio successivo](04-separare_php_e_html.md)
+[Esempio precedente](03-regex_per_il_codice_fiscale.md) · [Esempi del capitolo](README.md) · [Esempio successivo](05-separare_php_e_html.md)

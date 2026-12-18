@@ -6,7 +6,7 @@ dalla programmazione a oggetti fino ad API, database, sicurezza e deployment.
 - [Corso PHP](docs/README.md)
 - [Capitolo 2: Ambiente di sviluppo](docs/02-Ambiente_di_sviluppo/README.md)
 - [Capitolo 3: Sintassi e costrutti di base](docs/03-Sintassi_e_costrutti_di_base/README.md)
-- [Capitolo 4: Accesso a pagina riservata](docs/04-Accesso_a_pagina_riservata/01-il_problema_dell_accesso_riservato.md)
+- [Capitolo 4: Accesso a pagina riservata](docs/04-Accesso_a_pagina_riservata/README.md)
 - [Capitolo 5: Stringhe, espressioni regolari e funzioni](docs/05-Stringhe_espressioni_regolari_e_funzioni/README.md)
 - [Capitolo 6: Form validation](docs/06-Form_validation/README.md)
 - [Capitolo 7: Gestione delle sessioni nelle applicazioni web](docs/07-Gestione_delle_sessioni_nelle_applicazioni_web/README.md)

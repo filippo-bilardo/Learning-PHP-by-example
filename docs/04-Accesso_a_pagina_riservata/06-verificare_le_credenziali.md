@@ -26,4 +26,4 @@ non vuoti. Poi aggiungi un caso con password vuota e confronta il messaggio.
 
 ---
 
-[Guida precedente](05-credenziali_di_laboratorio.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](07-generare_la_risposta.md)
+[Guida precedente](05-credenziali_di_laboratorio.md) · [Indice del capitolo](README.md) · [Guida successiva](07-generare_la_risposta.md)

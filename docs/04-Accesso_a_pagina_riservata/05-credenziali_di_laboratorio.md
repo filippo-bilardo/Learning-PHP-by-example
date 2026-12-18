@@ -24,4 +24,4 @@ di password. Aggiorna anche il saluto per mantenerlo coerente.
 
 ---
 
-[Guida precedente](04-controllare_i_campi.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](06-verificare_le_credenziali.md)
+[Guida precedente](04-controllare_i_campi.md) · [Indice del capitolo](README.md) · [Guida successiva](06-verificare_le_credenziali.md)

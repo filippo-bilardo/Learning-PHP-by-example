@@ -26,4 +26,4 @@ direttamente con GET. La frase compare soltanto nella risposta al POST valido.
 
 ---
 
-[Guida precedente](07-generare_la_risposta.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](09-organizzare_l_esempio_completo.md)
+[Guida precedente](07-generare_la_risposta.md) · [Indice del capitolo](README.md) · [Guida successiva](09-organizzare_l_esempio_completo.md)

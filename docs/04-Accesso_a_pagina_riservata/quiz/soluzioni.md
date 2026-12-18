@@ -31,4 +31,4 @@
 29. **C. Il form iniziale** — Il GET è una nuova richiesta. In questo laboratorio la scheda è il risultato del POST valido e i dati precedenti non vengono riproposti.
 30. **C. Provare entrambe le coppie corrette e le due coppie incrociate** — Le prove positive mostrano la scheda prevista per ogni account. Le prove incrociate mostrano che ogni password deve corrispondere al proprio username.
 
-[Torna al quiz](README.md) · [Indice del capitolo](../../04-Accesso_a_pagina_riservata.md)
+[Torna al quiz](README.md) · [Indice del capitolo](../README.md)

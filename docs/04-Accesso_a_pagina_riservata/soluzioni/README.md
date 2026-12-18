@@ -41,4 +41,4 @@ Mantieni la scheda all'interno del ramo `consentito`.
 Apri direttamente il verificatore e prova due invii errati. Verifica i
 codici 405, 400 e 403 e controlla che la scheda compaia solo dopo un POST valido.
 
-[Torna agli esercizi](../esercizi/README.md) · [Indice del capitolo](../../04-Accesso_a_pagina_riservata.md)
+[Torna agli esercizi](../esercizi/README.md) · [Indice del capitolo](../README.md)

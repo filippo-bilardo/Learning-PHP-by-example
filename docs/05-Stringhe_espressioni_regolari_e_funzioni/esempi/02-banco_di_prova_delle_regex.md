@@ -71,4 +71,4 @@ backtracking: un pattern scritto male fallisce con `false` e il messaggio
 
 ---
 
-[Esempio precedente](01-operazioni_sulle_stringhe.md) · [Esempi del capitolo](README.md) · [Esempio successivo](03-libreria_di_funzioni_di_validazione.md)
+[Esempio precedente](01-operazioni_sulle_stringhe.md) · [Esempi del capitolo](README.md) · [Esempio successivo](03-regex_per_il_codice_fiscale.md)

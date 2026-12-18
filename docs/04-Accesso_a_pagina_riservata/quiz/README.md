@@ -218,4 +218,4 @@ Per ogni domanda scegli una sola risposta. Confronta le tue scelte con le [soluz
 - C. Provare entrambe le coppie corrette e le due coppie incrociate
 - D. Provare una sola coppia corretta
 
-[Indice del capitolo](../../04-Accesso_a_pagina_riservata.md)
+[Indice del capitolo](../README.md)

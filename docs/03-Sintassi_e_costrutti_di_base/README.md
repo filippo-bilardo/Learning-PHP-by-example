@@ -108,4 +108,4 @@ tipi e callback; avranno capitoli dedicati per uno studio completo.
 
 ---
 
-[Capitolo precedente: Ambiente di sviluppo](../02-Ambiente_di_sviluppo/README.md) · [Indice del corso](../README.md) · [Inizia dalla sintassi fondamentale](01-variabili_tipi_dati.md#sintassi-fondamentale-di-php) · [Indice del capitolo successivo: Accesso a pagina riservata](../04-Accesso_a_pagina_riservata.md)
+[Capitolo precedente: Ambiente di sviluppo](../02-Ambiente_di_sviluppo/README.md) · [Indice del corso](../README.md) · [Inizia dalla sintassi fondamentale](01-variabili_tipi_dati.md#sintassi-fondamentale-di-php) · [Indice del capitolo successivo: Accesso a pagina riservata](../04-Accesso_a_pagina_riservata/README.md)

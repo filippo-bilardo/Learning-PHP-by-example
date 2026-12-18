@@ -22,7 +22,7 @@ specifiche vengono utilizzati nelle attività che li richiedono.
 1. [Introduzione a PHP](01-Introduzione/README.md): linguaggio, modello client-server, HTTP, pagine statiche e dinamiche, sviluppo server-side.
 2. [Ambiente di sviluppo](02-Ambiente_di_sviluppo/README.md): Web4Student, php.ini, Apache, Nginx, XAMPP, GitHub Codespaces e altre soluzioni online.
 3. [Sintassi e costrutti di base](03-Sintassi_e_costrutti_di_base/README.md): variabili, tipi, operatori, strutture condizionali e cicli, con guide, esempi ed esercizi.
-4. [Accesso a pagina riservata](04-Accesso_a_pagina_riservata/01-il_problema_dell_accesso_riservato.md) — Form di login, controllo delle credenziali, esempi ed esercizi.
+4. [Accesso a pagina riservata](04-Accesso_a_pagina_riservata/README.md) — Form di login, controllo delle credenziali, esempi ed esercizi.
 5. [Stringhe, espressioni regolari e funzioni](05-Stringhe_espressioni_regolari_e_funzioni/README.md) — Stringhe UTF-8 e quoting, espressioni regolari, funzioni e librerie verificate con casi di prova, separazione fra PHP e HTML.
 6. [Form validation](06-Form_validation/README.md) — Perché e dove validare, controlli HTML5, validazione lato server con PHP, errori e output sicuro, casi limite, controlli JavaScript.
 7. [Gestione delle sessioni nelle applicazioni web](07-Gestione_delle_sessioni_nelle_applicazioni_web/README.md) — Stato tra richieste, pagine protette, durata della sessione e logout.

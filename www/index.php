@@ -58,7 +58,7 @@
 
     <h3>04 — Accesso a pagina riservata</h3>
     <ul>
-        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/04-Accesso_a_pagina_riservata.md">Guide ed esercizi</a></li>
+        <li><a href="https://github.com/filippo-bilardo/Learning-PHP-by-example/blob/main/docs/04-Accesso_a_pagina_riservata/README.md">Guide ed esercizi</a></li>
         <li><a href="04-accesso-a-pagina-riservata/">Laboratorio di accesso per la singola richiesta</a></li>
     </ul>
 

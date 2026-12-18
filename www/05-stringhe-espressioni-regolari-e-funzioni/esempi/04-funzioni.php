@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /*
- * Esempio 03 — Le funzioni in PHP.
+ * Esempio 04 — Le funzioni in PHP.
  * Usa la libreria validazione.php e verifica ogni funzione con una tabella
  * di casi di prova: input, risultato atteso, risultato ottenuto.
  */
@@ -77,12 +77,12 @@ foreach ($casi as [$descrizione, $calcola, $atteso]) {
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>02 — Le funzioni in PHP</title>
+    <title>04 — Le funzioni in PHP</title>
     <link rel="stylesheet" href="stile.css">
 </head>
 <body>
 <main>
-    <h1>02 — Le funzioni in PHP</h1>
+    <h1>04 — Le funzioni in PHP</h1>
     <p>Casi superati: <strong><?= $superati ?> su <?= count($casi) ?></strong>
         (data di riferimento <?= $oggi->format('d/m/Y') ?>).</p>
     <table>

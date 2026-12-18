@@ -24,4 +24,4 @@ codice HTTP e come torni al form. [Percorsi ed esempi completi](esempi/README.md
 
 ---
 
-[Guida precedente](08-mostrare_il_contenuto_riservato.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](10-errori_comuni_e_verifiche.md)
+[Guida precedente](08-mostrare_il_contenuto_riservato.md) · [Indice del capitolo](README.md) · [Guida successiva](10-errori_comuni_e_verifiche.md)

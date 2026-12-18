@@ -5,9 +5,10 @@ declare(strict_types=1);
 const ESEMPI = [
     '01-stringhe.php' => '01 — Le stringhe in PHP',
     '02-regex.php' => '02 — Le espressioni regolari in PHP: banco di prova',
-    '03-funzioni.php' => '03 — Le funzioni in PHP: libreria di validazione e casi di prova',
-    '04-contatti-mescolato.php' => '04a — Modulo contatti con PHP e HTML mescolati (da non imitare)',
-    '04-contatti.php' => '04b — Modulo contatti con logica, controllore e viste separati',
+    '03-codice-fiscale.php' => '03 — Il codice fiscale: tante regex, meno codice',
+    '04-funzioni.php' => '04 — Le funzioni in PHP: libreria di validazione e casi di prova',
+    '05-contatti-mescolato.php' => '05a — Modulo contatti con PHP e HTML mescolati (da non imitare)',
+    '05-contatti.php' => '05b — Modulo contatti con logica, controllore e viste separati',
 ];
 ?>
 <!doctype html>

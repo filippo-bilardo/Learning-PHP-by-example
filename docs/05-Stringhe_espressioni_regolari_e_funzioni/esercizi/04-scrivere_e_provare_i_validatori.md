@@ -1,7 +1,7 @@
 # Esercizio guidato 04 — Scrivere e provare i validatori
 
 Guida di riferimento: [03 — Le funzioni in PHP](../03-le_funzioni_in_php.md).
-Esempio collegato: [03 — Libreria di funzioni di validazione](../esempi/03-libreria_di_funzioni_di_validazione.md).
+Esempio collegato: [04 — Libreria di funzioni di validazione](../esempi/04-libreria_di_funzioni_di_validazione.md).
 
 ## Scenario e obiettivo
 

@@ -672,7 +672,7 @@ procedimento verrà automatizzato con PHPUnit.
 
 ## Esempio ed esercizio
 
-- [Esempio 03 — Libreria di funzioni di validazione](esempi/03-libreria_di_funzioni_di_validazione.md)
+- [Esempio 04 — Libreria di funzioni di validazione](esempi/04-libreria_di_funzioni_di_validazione.md)
 - [Esercizio guidato 04 — Scrivere e provare i validatori](esercizi/04-scrivere_e_provare_i_validatori.md)
 
 ## Riferimenti

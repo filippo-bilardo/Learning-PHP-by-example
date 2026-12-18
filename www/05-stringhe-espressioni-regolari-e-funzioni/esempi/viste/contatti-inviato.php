@@ -11,4 +11,4 @@
         <dd><?= nl2br(h($testo)) ?></dd>
     <?php endforeach; ?>
 </dl>
-<p><a href="04-contatti.php">Scrivi un altro messaggio</a></p>
+<p><a href="05-contatti.php">Scrivi un altro messaggio</a></p>

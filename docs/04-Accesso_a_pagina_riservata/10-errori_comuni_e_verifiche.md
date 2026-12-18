@@ -22,4 +22,4 @@ la causa e ripeti sia il caso errato sia quello riuscito.
 
 ---
 
-[Guida precedente](09-organizzare_l_esempio_completo.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md)
+[Guida precedente](09-organizzare_l_esempio_completo.md) · [Indice del capitolo](README.md)

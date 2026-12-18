@@ -560,4 +560,4 @@ e il messaggio d'errore deve usare la stessa unità.
 
 ---
 
-[Capitolo precedente — Accesso a pagina riservata](../04-Accesso_a_pagina_riservata/01-il_problema_dell_accesso_riservato.md) · [Indice del capitolo](README.md) · [Guida successiva](02-le_espressioni_regolari_in_php.md)
+[Capitolo precedente — Accesso a pagina riservata](../04-Accesso_a_pagina_riservata/README.md) · [Indice del capitolo](README.md) · [Guida successiva](02-le_espressioni_regolari_in_php.md)

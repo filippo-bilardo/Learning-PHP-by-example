@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 /*
  * Libreria di funzioni di validazione riutilizzabili: copia della libreria
- * dell'esempio 03 del capitolo 05, così il capitolo resta autonomo.
+ * dell'esempio 04 del capitolo 05, così il capitolo resta autonomo.
  * Ogni funzione riceve testo già acquisito e restituisce un risultato
  * verificabile: un valore convertito, null oppure un messaggio di errore.
  * Il file non produce output: si include con require_once.

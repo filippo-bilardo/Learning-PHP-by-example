@@ -2,10 +2,10 @@
 declare(strict_types=1);
 
 /*
- * Esempio 04 — Separare PHP e HTML (guida 04).
+ * Esempio 05 — Separare PHP e HTML (guida 04).
  * Questo file è il «controllore»: legge la richiesta, chiama la logica,
  * sceglie codice HTTP e vista. Non contiene HTML.
- * Confrontalo con 04-contatti-mescolato.php, che fa le stesse cose
+ * Confrontalo con 05-contatti-mescolato.php, che fa le stesse cose
  * mescolando elaborazione e output.
  */
 
@@ -42,6 +42,6 @@ if ($inviato && $esito['errori'] === []) {
 }
 
 echo vista('pagina', [
-    'titolo' => '07 — Scrivi alla redazione',
+    'titolo' => '05 — Scrivi alla redazione',
     'contenuto' => $contenuto,
 ]);

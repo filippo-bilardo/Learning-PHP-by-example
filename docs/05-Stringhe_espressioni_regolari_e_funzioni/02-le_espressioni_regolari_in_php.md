@@ -286,6 +286,11 @@ Un pattern lungo si legge spezzandolo nei suoi blocchi:
 Il pattern controlla la forma, non il carattere di controllo né l'esistenza
 del codice: `RSSMRA80A01F205A` passa ugualmente.
 
+L'[esempio 03](esempi/03-regex_per_il_codice_fiscale.md) riprende questo
+pattern: lo confronta con lo stesso controllo scritto senza regex, mostra
+quattro modi equivalenti di scriverlo e lo completa con il codice che
+verifica il giorno e il carattere di controllo.
+
 ## Pattern utili per un'anagrafica
 
 | Dato | Pattern | Accetta | Rifiuta |
@@ -473,6 +478,7 @@ esempio scrivi `[\p{L} '\-]` invece di `[\p{L} '-]`.
 ## Esempio ed esercizio
 
 - [Esempio 02 — Banco di prova delle regex](esempi/02-banco_di_prova_delle_regex.md)
+- [Esempio 03 — Il codice fiscale: tante regex, meno codice](esempi/03-regex_per_il_codice_fiscale.md)
 - [Esercizio guidato 03 — Progettare e provare le regex](esercizi/03-progettare_e_provare_le_regex.md)
 
 ## Riferimenti

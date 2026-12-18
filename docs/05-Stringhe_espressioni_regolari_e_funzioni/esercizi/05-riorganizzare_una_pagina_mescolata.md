@@ -1,7 +1,7 @@
 # Esercizio guidato 05 — Riorganizzare una pagina mescolata
 
 Guida di riferimento: [04 — Separare PHP e HTML](../04-separare_php_e_html.md).
-Esempio collegato: [04 — Separare PHP e HTML](../esempi/04-separare_php_e_html.md).
+Esempio collegato: [05 — Separare PHP e HTML](../esempi/05-separare_php_e_html.md).
 
 ## Scenario e obiettivo
 
@@ -191,7 +191,7 @@ confrontando le chiavi di `errori` con quelle attese (come in `test-validatori.p
 
 ### 4. Terza tappa: sposta l'HTML nelle viste
 
-1. Copia `vista.php` dall'esempio 04 (`www/05-stringhe-espressioni-regolari-e-funzioni/esempi/vista.php`)
+1. Copia `vista.php` dall'esempio 05 (`www/05-stringhe-espressioni-regolari-e-funzioni/esempi/vista.php`)
    e cambia il `require_once` iniziale in `require_once __DIR__ . '/../validatori.php';`,
    il file che definisce `h()`.
 2. Crea `viste/pagina.php` (layout con `$titolo` e `$contenuto`),

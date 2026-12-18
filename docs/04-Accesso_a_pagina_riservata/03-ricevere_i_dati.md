@@ -27,4 +27,4 @@ letta da `$_GET`. Il controllo del login legge i valori da `$_POST`.
 
 ---
 
-[Guida precedente](02-costruire_il_form.md) · [Indice del capitolo](../04-Accesso_a_pagina_riservata.md) · [Guida successiva](04-controllare_i_campi.md)
+[Guida precedente](02-costruire_il_form.md) · [Indice del capitolo](README.md) · [Guida successiva](04-controllare_i_campi.md)

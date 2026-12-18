@@ -22,7 +22,7 @@ $messaggio = static fn (string $campo, string $aiuto = ''): string =>
     </div>
 <?php endif; ?>
 
-<form method="post" action="04-contatti.php" novalidate>
+<form method="post" action="05-contatti.php" novalidate>
     <p>
         <label for="nome">Nome e cognome</label>
         <input id="nome" name="nome" autocomplete="name" aria-describedby="msg-nome"<?= $invalido('nome') ?>
