@@ -30,7 +30,9 @@ const CF_ALTRE_REGEX = [
     'giorno 01-31 e 41-71' => '/^[A-Z]{6}\d{2}[A-EHLMPR-T](?:[04][1-9]|[1256]\d|[37][01])[A-Z]\d{3}[A-Z]\z/',
     // Tentativo di controllare giorno e omocodia insieme: contiene errori,
     // vedi la sezione 5 della pagina dell'esempio.
-    'tutto in una regex'   => '/^[A-Z]{6}[0-9LMNPQRSTUV]{2}[ABCDEHLMPRST](?:[04][1-9]|[1256][0-9]|[37][01]|[LMNPQ][MNPQRSTUV]|[MNRST][LMNPQRSTUV]|[PU][LM])[A-Z][0-9LMNPQRSTUV]{3}[A-Z]$/i',
+    'tutto in una regex'   => '/^[A-Z]{6}[0-9LMNPQRSTUV]{2}[ABCDEHLMPRST](?:[04][1-9]|[1256][0-9]|[37][01]|[LMNPQ][MNPQRSTUV]|[MNRST][LMNPQRSTUV]|[PU][LM])[A-Z][0-9LMNPQRSTUV]{3}[A-Z]$/i',    // Regex completa: terne di lettere, giorni del mese, anni bisestili,
+    // codice del comune; vedi la sezione 5 della pagina dell'esempio.
+    'regex completa'       => '/^(?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\dLMNP-V]|[0L][1-9MNP-V]))[A-Z]$|^[0-9]{11}$/i',
 ];
 
 // La stessa regola della prima regex, scritta senza espressioni regolari.
