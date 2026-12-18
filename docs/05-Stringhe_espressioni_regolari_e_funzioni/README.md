@@ -46,13 +46,13 @@ le pagine dei capitoli successivi.
 
 | Guida | Esempio | Esercizio guidato |
 |---|---|---|
-| 01 | [01 — Operazioni sulle stringhe](esempi/01-operazioni_sulle_stringhe.md) | [01 — La scheda del nome](esercizi/01-la_scheda_del_nome.md) |
-| 02 | [02 — Banco di prova delle regex](esempi/02-banco_di_prova_delle_regex.md) | [02 — Progettare e provare le regex](esercizi/02-progettare_e_provare_le_regex.md) |
-| 03 | [03 — Libreria di funzioni di validazione](esempi/03-libreria_di_funzioni_di_validazione.md) | [03 — Scrivere e provare i validatori](esercizi/03-scrivere_e_provare_i_validatori.md) |
-| 04 | [04 — Separare PHP e HTML](esempi/04-separare_php_e_html.md) | [04 — Riorganizzare una pagina mescolata](esercizi/04-riorganizzare_una_pagina_mescolata.md) |
+| 01 | [01 — Operazioni sulle stringhe](esempi/01-operazioni_sulle_stringhe.md) | [01 — La scheda del nome](esercizi/01-la_scheda_del_nome.md)<br>[02 — Un form scritto con heredoc](esercizi/02-form_con_heredoc.md) |
+| 02 | [02 — Banco di prova delle regex](esempi/02-banco_di_prova_delle_regex.md) | [03 — Progettare e provare le regex](esercizi/03-progettare_e_provare_le_regex.md) |
+| 03 | [03 — Libreria di funzioni di validazione](esempi/03-libreria_di_funzioni_di_validazione.md) | [04 — Scrivere e provare i validatori](esercizi/04-scrivere_e_provare_i_validatori.md) |
+| 04 | [04 — Separare PHP e HTML](esempi/04-separare_php_e_html.md) | [05 — Riorganizzare una pagina mescolata](esercizi/05-riorganizzare_una_pagina_mescolata.md) |
 
 Gli esercizi guidati si svolgono in `www/cap05-esercizi/`. La libreria
-`validatori.php` degli esercizi 02 e 03 sarà usata nel capitolo 06 per il
+`validatori.php` degli esercizi 03 e 04 sarà usata nel capitolo 06 per il
 form di anagrafica utenti.
 
 ## Laboratori e autovalutazione

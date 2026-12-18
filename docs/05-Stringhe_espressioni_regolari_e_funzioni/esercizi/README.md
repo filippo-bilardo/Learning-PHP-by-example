@@ -9,15 +9,16 @@ repository: gli script da terminale si eseguono dalla radice con
 ## Esercizi guidati
 
 Ogni esercizio guidato ha una pagina con passi, risultato atteso e criteri
-di completamento. Gli esercizi 02 e 03 costruiscono la libreria
+di completamento. Gli esercizi 03 e 04 costruiscono la libreria
 `validatori.php`, che il capitolo 06 userà per il form di anagrafica utenti.
 
 | N. | Esercizio | Guida | File prodotti |
 |---|---|---|---|
 | 01 | [La scheda del nome](01-la_scheda_del_nome.md) | [01](../01-le_stringhe_in_php.md) | `scheda-nome.php` |
-| 02 | [Progettare e provare le regex](02-progettare_e_provare_le_regex.md) | [02](../02-le_espressioni_regolari_in_php.md) | `prove-regex.php` |
-| 03 | [Scrivere e provare i validatori](03-scrivere_e_provare_i_validatori.md) | [03](../03-le_funzioni_in_php.md) | `validatori.php`, `test-validatori.php` |
-| 04 | [Riorganizzare una pagina mescolata](04-riorganizzare_una_pagina_mescolata.md) | [04](../04-separare_php_e_html.md) | `newsletter/` con controllore, logica e viste |
+| 02 | [Un form scritto con heredoc](02-form_con_heredoc.md) | [01](../01-le_stringhe_in_php.md) | `iscrizione-heredoc.php` |
+| 03 | [Progettare e provare le regex](03-progettare_e_provare_le_regex.md) | [02](../02-le_espressioni_regolari_in_php.md) | `prove-regex.php` |
+| 04 | [Scrivere e provare i validatori](04-scrivere_e_provare_i_validatori.md) | [03](../03-le_funzioni_in_php.md) | `validatori.php`, `test-validatori.php` |
+| 05 | [Riorganizzare una pagina mescolata](05-riorganizzare_una_pagina_mescolata.md) | [04](../04-separare_php_e_html.md) | `newsletter/` con controllore, logica e viste |
 
 ## Esercizi autonomi
 

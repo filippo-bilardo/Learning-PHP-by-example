@@ -102,7 +102,7 @@ Confronta il tuo lavoro con le [soluzioni commentate](../soluzioni/README.md).
 
 Questi esercizi completano la **gestione dell'anagrafica utenti** in
 `www/cap06-esercizi/`, usando la libreria `validatori.php` costruita negli
-[esercizi guidati 02 e 03 del capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/esercizi/README.md)
+[esercizi guidati 03 e 04 del capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/esercizi/README.md)
 in `www/cap05-esercizi/`. Svolgili in ordine: il form passa dai controlli
 HTML5 a quelli PHP, poi a quelli JavaScript.
 

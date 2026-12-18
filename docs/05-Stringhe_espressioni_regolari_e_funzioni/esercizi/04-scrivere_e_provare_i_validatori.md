@@ -1,4 +1,4 @@
-# Esercizio guidato 03 — Scrivere e provare i validatori
+# Esercizio guidato 04 — Scrivere e provare i validatori
 
 Guida di riferimento: [03 — Le funzioni in PHP](../03-le_funzioni_in_php.md).
 Esempio collegato: [03 — Libreria di funzioni di validazione](../esempi/03-libreria_di_funzioni_di_validazione.md).
@@ -9,9 +9,9 @@ Nel capitolo 06 realizzerai il form di **anagrafica utenti**. Prima
 prepari la libreria di funzioni che controllerà i dati e uno script che la
 verifica con una tabella di casi di prova. Le funzioni non stampano nulla:
 restituiscono un messaggio di errore oppure `null`. I formati usano i
-pattern progettati nell'[esercizio 02](02-progettare_e_provare_le_regex.md).
+pattern progettati nell'[esercizio 03](03-progettare_e_provare_le_regex.md).
 
-**Prerequisiti:** guide 01, 02 e 03; esercizio 02 completato.
+**Prerequisiti:** guide 01, 02 e 03; esercizio 03 completato.
 
 ## Ambiente e file
 
@@ -73,7 +73,7 @@ al posto del confronto con `''`?
 
 ### 3. CAP e provincia con le regex
 
-Trasforma in funzioni i pattern dell'esercizio 02. Il confronto `!== 1`
+Trasforma in funzioni i pattern dell'esercizio 03. Il confronto `!== 1`
 tratta come errore anche un `false` dovuto a un pattern sbagliato.
 
 ```php
@@ -137,7 +137,7 @@ function erroreCodiceFiscale(string $cf): ?string
 
 ### 5. Il cellulare: una funzione che normalizza
 
-Il passo 3 dell'esercizio 02 normalizzava il cellulare dentro un ciclo.
+Il passo 3 dell'esercizio 03 normalizzava il cellulare dentro un ciclo.
 Come funzione restituisce il numero normalizzato oppure `null`, così chi la
 chiama ottiene in un colpo solo l'esito e il valore da salvare.
 
@@ -255,4 +255,4 @@ correggi la funzione, non il caso di prova.
 
 ---
 
-[Esercizio precedente](02-progettare_e_provare_le_regex.md) · [Esercizi del capitolo](README.md) · [Esercizio successivo](04-riorganizzare_una_pagina_mescolata.md)
+[Esercizio precedente](03-progettare_e_provare_le_regex.md) · [Esercizi del capitolo](README.md) · [Esercizio successivo](05-riorganizzare_una_pagina_mescolata.md)

@@ -1,4 +1,4 @@
-# Esercizio guidato 04 — Riorganizzare una pagina mescolata
+# Esercizio guidato 05 — Riorganizzare una pagina mescolata
 
 Guida di riferimento: [04 — Separare PHP e HTML](../04-separare_php_e_html.md).
 Esempio collegato: [04 — Separare PHP e HTML](../esempi/04-separare_php_e_html.md).
@@ -11,7 +11,7 @@ quando i dati sono sbagliati e si interrompe con un campo inviato come
 array. Riorganizzala in tre tappe, verificando dopo ciascuna che il
 comportamento visibile resti uguale e che le risposte HTTP migliorino.
 
-**Prerequisiti:** guide 03 e 04; esercizio 03 completato.
+**Prerequisiti:** guide 03 e 04; esercizio 04 completato.
 
 ## Ambiente e file
 
@@ -20,7 +20,7 @@ comportamento visibile resti uguale e che le risposte HTTP migliorino.
 | Cartella di lavoro | `www/cap05-esercizi/newsletter/` |
 | File di partenza | `newsletter.php` (da creare con il codice qui sotto) |
 | File da creare | `logica.php`, `vista.php`, `viste/pagina.php`, `viste/form.php`, `viste/iscritto.php`, `prove.php` |
-| File riutilizzato | `www/cap05-esercizi/validatori.php` (esercizio 03) per `testoRicevuto()` e `h()` |
+| File riutilizzato | `www/cap05-esercizi/validatori.php` (esercizio 04) per `testoRicevuto()` e `h()` |
 | URL | `http://127.0.0.1:8000/cap05-esercizi/newsletter/newsletter.php` |
 
 ## Il codice di partenza
@@ -187,7 +187,7 @@ chiamata a `validaNewsletter($_POST)` e codice HTTP.
 Poi crea `prove.php`, da eseguire con `php prove.php`, con almeno questi
 casi: valido; nome con soli spazi; email `ada@`; frequenza `annuale`;
 consenso mancante; `nome` come array. Per ognuno stampa `OK` o `KO`
-confrontando le chiavi di `errori` con quelle attese (come in `test-validatori.php` dell'esercizio 03).
+confrontando le chiavi di `errori` con quelle attese (come in `test-validatori.php` dell'esercizio 04).
 
 ### 4. Terza tappa: sposta l'HTML nelle viste
 
@@ -230,4 +230,4 @@ confrontando le chiavi di `errori` con quelle attese (come in `test-validatori.p
 
 ---
 
-[Esercizio precedente](03-scrivere_e_provare_i_validatori.md) · [Esercizi del capitolo](README.md)
+[Esercizio precedente](04-scrivere_e_provare_i_validatori.md) · [Esercizi del capitolo](README.md)

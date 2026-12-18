@@ -11,14 +11,14 @@ validazione lato server: PHP controlla ogni campo, risponde 400 con i
 messaggi accanto ai campi e i valori già inseriti, oppure 200 con il
 riepilogo dei dati accettati, senza la password.
 
-**Prerequisiti:** guide 03, 04 e 05; esercizi guidati 02 e 03 del capitolo 05 ed esercizio 01 completati.
+**Prerequisiti:** guide 03, 04 e 05; esercizi guidati 03 e 04 del capitolo 05 ed esercizio 01 completati.
 
 ## Ambiente e file
 
 | Voce | Valore |
 |---|---|
 | File da modificare | `www/cap06-esercizi/anagrafica.php` |
-| File usato | `www/cap05-esercizi/validatori.php` (esercizi guidati 02 e 03 del [capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/README.md)) |
+| File usato | `www/cap05-esercizi/validatori.php` (esercizi guidati 03 e 04 del [capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/README.md)) |
 | URL | `http://127.0.0.1:8000/cap06-esercizi/anagrafica.php` |
 
 ## Passi guidati

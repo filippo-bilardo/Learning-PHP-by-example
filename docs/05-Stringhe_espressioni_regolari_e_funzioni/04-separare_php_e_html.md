@@ -554,7 +554,7 @@ Lo schema controllore–logica–vista anticipa il pattern **MVC**
 ## Esempio ed esercizio
 
 - [Esempio 04 — Separare PHP e HTML](esempi/04-separare_php_e_html.md)
-- [Esercizio guidato 04 — Riorganizzare una pagina mescolata](esercizi/04-riorganizzare_una_pagina_mescolata.md)
+- [Esercizio guidato 05 — Riorganizzare una pagina mescolata](esercizi/05-riorganizzare_una_pagina_mescolata.md)
 
 ## Riferimenti
 

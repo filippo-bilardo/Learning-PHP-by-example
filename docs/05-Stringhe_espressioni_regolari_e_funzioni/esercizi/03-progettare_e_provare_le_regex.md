@@ -1,4 +1,4 @@
-# Esercizio guidato 02 — Progettare e provare le regex
+# Esercizio guidato 03 — Progettare e provare le regex
 
 Guida di riferimento: [02 — Le espressioni regolari in PHP](../02-le_espressioni_regolari_in_php.md).
 Esempio collegato: [02 — Banco di prova delle regex](../esempi/02-banco_di_prova_delle_regex.md).
@@ -9,7 +9,7 @@ Il form di **anagrafica utenti** del capitolo 06 chiede CAP, provincia,
 nome, cognome, codice fiscale e cellulare. Ognuno ha un formato preciso. In
 questo esercizio progetti un pattern per ciascun dato con il banco di prova,
 poi scrivi uno script da terminale che verifica tutti i pattern su una
-tabella di casi. Nell'[esercizio 03](03-scrivere_e_provare_i_validatori.md)
+tabella di casi. Nell'[esercizio 04](04-scrivere_e_provare_i_validatori.md)
 gli stessi pattern diventeranno funzioni di validazione.
 
 **Prerequisiti:** guide 01 e 02; array e `foreach` del capitolo 03.
@@ -177,4 +177,4 @@ correggi il pattern, non il caso di prova.
 
 ---
 
-[Esercizio precedente](01-la_scheda_del_nome.md) · [Esercizi del capitolo](README.md) · [Esercizio successivo](03-scrivere_e_provare_i_validatori.md)
+[Esercizio precedente](02-form_con_heredoc.md) · [Esercizi del capitolo](README.md) · [Esercizio successivo](04-scrivere_e_provare_i_validatori.md)

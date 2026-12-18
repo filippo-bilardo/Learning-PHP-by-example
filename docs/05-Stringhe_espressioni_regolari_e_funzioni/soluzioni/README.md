@@ -59,7 +59,7 @@ function targaNormalizzata(string $targa): ?string
 - La classe `[A-HJ-NPR-TV-Z]` elenca gli intervalli ammessi saltando I, O,
   Q e U: è più leggibile di 22 lettere scritte una per una.
 - La normalizzazione (spazi, trattini, maiuscole) viene **prima** del
-  controllo, come per il cellulare dell'esercizio guidato 03.
+  controllo, come per il cellulare dell'esercizio guidato 04.
 - `\z` rifiuta un a capo finale; in questo caso `\s` lo avrebbe già tolto,
   ma l'ancora corretta rende la regola indipendente dalla normalizzazione.
 
@@ -84,7 +84,7 @@ foreach ($casi as [$input, $atteso]) {
 
 ## Avanzato — Pagina di controllo delle targhe
 
-Struttura della cartella `targhe/`. Come nell'esercizio guidato 04, in
+Struttura della cartella `targhe/`. Come nell'esercizio guidato 05, in
 `vista.php` il `require_once` iniziale diventa
 `require_once __DIR__ . '/../validatori.php';`.
 

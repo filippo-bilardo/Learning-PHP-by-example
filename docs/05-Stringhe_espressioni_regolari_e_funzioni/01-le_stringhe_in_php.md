@@ -548,6 +548,7 @@ e il messaggio d'errore deve usare la stessa unità.
 
 - [Esempio 01 — Operazioni sulle stringhe](esempi/01-operazioni_sulle_stringhe.md)
 - [Esercizio guidato 01 — La scheda del nome](esercizi/01-la_scheda_del_nome.md)
+- [Esercizio guidato 02 — Un form scritto con heredoc](esercizi/02-form_con_heredoc.md)
 
 ## Riferimenti
 

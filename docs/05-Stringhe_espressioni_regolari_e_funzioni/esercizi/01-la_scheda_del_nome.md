@@ -144,9 +144,9 @@ byte della `ò` sono stati invertiti e non formano più un carattere valido.
 
 1. L'ultimo caso propone uno username con `<` e `>`. Aggiungi un passo che
    rimuove ogni carattere diverso da `a-z`, `0-9` e `_`. Lo farai con una
-   regex nell'[esercizio 02](02-progettare_e_provare_le_regex.md).
+   regex nell'[esercizio 03](03-progettare_e_provare_le_regex.md).
 2. Aggiungi `ç`, `ñ` e `ü` alla tabella degli accenti e verifica con `Müller`.
 
 ---
 
-[Esercizi del capitolo](README.md) · [Esercizio successivo](02-progettare_e_provare_le_regex.md)
+[Esercizi del capitolo](README.md) · [Esercizio successivo](02-form_con_heredoc.md)

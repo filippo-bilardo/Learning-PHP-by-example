@@ -11,7 +11,7 @@ account. In questo esercizio usi solo i tipi e gli attributi HTML; PHP si
 limita a mostrare i dati ricevuti. Gli esercizi 02 e 03 aggiungeranno la
 validazione PHP e quella JavaScript allo stesso file.
 
-**Prerequisiti:** guida 02; esercizi guidati 02 e 03 del [capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/README.md) per le regole dei campi.
+**Prerequisiti:** guida 02; esercizi guidati 03 e 04 del [capitolo 05](../../05-Stringhe_espressioni_regolari_e_funzioni/README.md) per le regole dei campi.
 
 ## Ambiente e file
 
