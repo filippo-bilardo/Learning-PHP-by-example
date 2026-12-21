@@ -117,4 +117,4 @@ differenza osservata usando i criteri della tabella.
 
 ---
 
-[Guida precedente: GitHub e Codespaces](07-sviluppo_online_con_github_e_codespaces.md) · [Indice del capitolo](README.md) · [Indice del corso](../README.md)
+[Guida precedente: GitHub e Codespaces](07-sviluppo_online_con_github_e_codespaces.md) · [Indice del capitolo](README.md) · [Guida successiva: PHP da riga di comando](09-php_da_riga_di_comando.md)

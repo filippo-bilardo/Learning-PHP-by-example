@@ -13,6 +13,7 @@ corso, la cui cartella pubblica è sempre `www`.
 - Preparare un ambiente locale con XAMPP.
 - Usare GitHub e Codespaces per conservare ed eseguire il progetto.
 - Valutare altre soluzioni online in base alle funzioni necessarie.
+- Usare PHP dal terminale per eseguire script, controllare la sintassi e avviare il server integrato.
 
 ## Guide
 
@@ -26,6 +27,7 @@ corso, la cui cartella pubblica è sempre `www`.
 | [06 — Ambiente locale con XAMPP](06-ambiente_locale_con_xampp.md) | Installazione, pannello di controllo, htdocs e configurazione del progetto |
 | [07 — Sviluppo online con GitHub e Codespaces](07-sviluppo_online_con_github_e_codespaces.md) | Repository, dev container, porta 8000 e salvataggio del lavoro |
 | [08 — Altre soluzioni di sviluppo online](08-altre_soluzioni_online.md) | Ambienti remoti, piattaforme gestite dalla scuola e playground PHP |
+| [09 — PHP da riga di comando](09-php_da_riga_di_comando.md) | Terminale, SAPI CLI, `php -r`, argomenti, STDIN/STDOUT/STDERR, `php -l` e server integrato |
 
 ## Esercizi guidati
 
@@ -58,6 +60,7 @@ contemporaneamente tutti i server descritti.
 | Sviluppo nel browser a partire dal repository | Guida 07 |
 | Studio della configurazione dei server | Guide 03, 04 e 05 in un ambiente amministrabile |
 | Confronto con altri strumenti | Guida 08 |
+| Uso del terminale, in qualsiasi ambiente | Guida 09 |
 
 Le configurazioni Apache e Nginx sono esempi per un laboratorio Linux con
 PHP-FPM già installato. Percorsi, versioni e nomi dei servizi vanno adattati;

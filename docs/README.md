@@ -20,7 +20,7 @@ specifiche vengono utilizzati nelle attività che li richiedono.
 ## Capitoli disponibili
 
 1. [Introduzione a PHP](01-Introduzione/README.md): linguaggio, modello client-server, HTTP, pagine statiche e dinamiche, sviluppo server-side.
-2. [Ambiente di sviluppo](02-Ambiente_di_sviluppo/README.md): Web4Student, php.ini, Apache, Nginx, XAMPP, GitHub Codespaces e altre soluzioni online.
+2. [Ambiente di sviluppo](02-Ambiente_di_sviluppo/README.md): Web4Student, php.ini, Apache, Nginx, XAMPP, GitHub Codespaces, altre soluzioni online e PHP da riga di comando.
 3. [Sintassi e costrutti di base](03-Sintassi_e_costrutti_di_base/README.md): variabili, tipi, operatori, strutture condizionali e cicli, con guide, esempi ed esercizi.
 4. [Accesso a pagina riservata](04-Accesso_a_pagina_riservata/README.md) — Form di login, controllo delle credenziali, esempi ed esercizi.
 5. [Stringhe, espressioni regolari e funzioni](05-Stringhe_espressioni_regolari_e_funzioni/README.md) — Stringhe UTF-8 e quoting, espressioni regolari, funzioni e librerie verificate con casi di prova, separazione fra PHP e HTML.
